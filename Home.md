@@ -1,3 +1,4 @@
 # Mesa Wiki
 
-Welcome to the mesa wiki!
+
+**Mesa** is an agent-based modeling framework for Python.
