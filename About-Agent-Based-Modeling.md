@@ -1,4 +1,3 @@
-# About Mesa
 The front page says somewhere that
 
 > Mesa is an an agent-based modeling framework for Python.
