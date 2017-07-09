@@ -5,6 +5,15 @@ This page is used to collect mentions of Mesa in the wild. Citation style id Chi
 ### 2017 
 Isern Bennassar, Lluís. 2017. “A Highly Scalable Infrastructure for Policy Optimization Based on Open Data,” April. http://repositori.upf.edu/handle/10230/30902. (Bachelor Thesis)
 
+### 2016
+
+Compagni, Simone Delli. 2016. “Agent-Based Modelling Analysis of the Market Penetration of Fuel Cell Vehicles in Germany.” Milano, Italy: Politecnico di Milano. https://www.politesi.polimi.it/bitstream/10589/118269/3/2016_04_Delli%20Compagni.pdf. (Masters Thesis)
+
+### 2015
+Schwarz, Phillip, and Pruyt, Erik. 2015. “Modeling and Simulation the Zika Outbreak under Deep Uncertainty: A Multi-Method Multi-Resolution Approach.” In 34th International Conference of the System Dynamics Society. Delft, Netherlands. http://www.systemdynamics.org/conferences/2016/proceed/papers/P1311.pdf.
+
+Soyler Akbas, Asli. 2015. “Agent-Based and System Dynamics Hybrid Modeling and Simulation Approach Using Systems Modeling Language.” Electronic Theses and Dissertations, January. http://stars.library.ucf.edu/etd/5167.
+
 ## Talks 
 
 ### 2016
