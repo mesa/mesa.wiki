@@ -4,6 +4,11 @@ This page is used to collect mentions of Mesa in the wild. Citation style id Chi
 
 ## Talks 
 
+### 2016
+Kazil, Jacqueline. 2016. [“Agent-Based Modeling in Python.”](https://pydata.org/dc2016/speaker/profile/39/) presented at the [PyData DC 2016](https://pydata.org/dc2016/), McLean, VA, October 8. https://www.youtube.com/watch?v=bjjoHji8KUQ.
+
+
 ## Blog posts
 
-June 26, 2017 -- Wassermann, Sophia N. 2017. “Summer of Data Science June Update: A Greek Tragedy.” Personal blog. Sophia N. Wassermann. June 26. https://sowasser.com//summer-of-data-science-june-update/.
+### 2017
+Wassermann, Sophia N. 2017. “Summer of Data Science June Update: A Greek Tragedy.” Personal blog. Sophia N. Wassermann. June 26. https://sowasser.com//summer-of-data-science-june-update/.
