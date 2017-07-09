@@ -2,6 +2,9 @@ This page is used to collect mentions of Mesa in the wild. Citation style id Chi
 
 ## Publications
 
+### 2017 
+Isern Bennassar, Lluís. 2017. “A Highly Scalable Infrastructure for Policy Optimization Based on Open Data,” April. http://repositori.upf.edu/handle/10230/30902. (Bachelor Thesis)
+
 ## Talks 
 
 ### 2016
