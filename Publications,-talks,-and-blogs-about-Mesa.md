@@ -26,4 +26,4 @@ Kazil, Jacqueline. 2016. [“Agent-Based Modeling in Python.”](https://pydata.
 ## Blog posts
 
 ### 2017
-Wassermann, Sophia N. 2017. “Summer of Data Science June Update: A Greek Tragedy.” Personal blog. Sophia N. Wassermann. June 26. https://sowasser.com//summer-of-data-science-june-update/.
+Wassermann, Sophia N. 2017. “Summer of Data Science June Update: A Greek Tragedy.” Personal blog. Sophia N. Wassermann. June 26. https://sowasser.com/summer-of-data-science-june-update/.
