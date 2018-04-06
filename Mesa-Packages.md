@@ -1,4 +1,4 @@
-## Bilateral Shapley Value
+## [Bilateral Shapley Value] (https://github.com/tpike3/bilateralshapley)
 * **Field**: Coalition Game Theory
-* **Repository**: [GitHub tpike3](https://github.com/tpike3/bilateralshapley)
 * **Author**: Tom Pike
+* **Description**: An algorithm for assessing how agents may form coalitions.  
