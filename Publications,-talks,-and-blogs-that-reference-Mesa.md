@@ -8,6 +8,8 @@ Fernández Escobar, Guillermo. "Design and Implementation of an Agent-based Crow
 
 Isern Bennassar, Lluís. 2017. “A Highly Scalable Infrastructure for Policy Optimization Based on Open Data,” April. http://repositori.upf.edu/handle/10230/30902. (Bachelor Thesis)
 
+Pires, B., Goldstein, J., Molfino, E., & Ziemer, K., 2017, Knowledge Sharing in a Dynamic, Multi-level Organization: Exploring Cascade and Threshold Models of Diffusion, in the post-proceedings of 2017 International Conference of The Computational Social Science Society of the Americas, 19th-22nd October, Santa Fe, NM, p. 21. ACM.
+
 ### 2016
 
 Compagni, Simone Delli. 2016. “Agent-Based Modelling Analysis of the Market Penetration of Fuel Cell Vehicles in Germany.” Milano, Italy: Politecnico di Milano. https://www.politesi.polimi.it/bitstream/10589/118269/3/2016_04_Delli%20Compagni.pdf. (Masters Thesis)
