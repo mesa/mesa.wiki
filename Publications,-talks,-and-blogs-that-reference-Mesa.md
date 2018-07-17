@@ -2,6 +2,8 @@ This page is used to collect mentions of Mesa in the wild. Citation style id Chi
 
 ## Publications
 
+All found publications: https://scholar.google.com/scholar?hl=en&as_sdt=5%2C38&cites=4369546166472446068&scipsc=&as_ylo=&as_yhi= 
+
 ### 2017 
 Fernández Escobar, Guillermo. "Design and Implementation of an Agent-based Crowd Simulation Model for Evacuation of University Buildings Using Python." (2017).
 (Example of an evacuation model in Mesa.)
