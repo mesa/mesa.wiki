@@ -11,5 +11,5 @@
 ## [Multi-Level Mesa](https://github.com/tpike3/ml_mesa)
 * **Field**: Complex Adaptive Systems
 * **Overview**: A Mesa extension which allows for the inclusion of groups (modules) and levels (hierarchies) of agent groups. Increases synergy of Networks and ABMs by allowing users to dynamically change their schedule based on underlying complex network of agent population [Detailed Description](https://github.com/tpike3/ml_mesa/blob/master/README.md)
-*[Example Implementation](https://github.com/tpike3/SugarScape)
+* [Example Implementations](https://github.com/tpike3/SugarScape)
 * **Author(s)**: Tom Pike
