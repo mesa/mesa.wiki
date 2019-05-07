@@ -6,12 +6,12 @@
 ## [Bilateral Shapley Value](https://github.com/tpike3/bilateralshapley)
 * **Field**: Coalition Game Theory
 * **Overview**: An algorithm for forming agents into coalitions. [Detailed Description](https://github.com/tpike3/bilateralshapley/blob/master/README.md)
-* [Integrating Computational Tools into Foreign Policy: Introducing Mesa Packages with a Coalition Algorithm](https://www.ipsonet.org/publications/open-access/policy-and-complex-systems/policy-and-complex-systems-volume-4-number-2-fall-2018)
+* **Paper**: [Integrating Computational Tools into Foreign Policy: Introducing Mesa Packages with a Coalition Algorithm](https://www.ipsonet.org/publications/open-access/policy-and-complex-systems/policy-and-complex-systems-volume-4-number-2-fall-2018)
 * **Author(s)**: Tom Pike
 
 ## [Multi-Level Mesa](https://github.com/tpike3/multilevel_mesa)
 * **Field**: Complex Adaptive Systems
 * **Overview**: A Mesa extension which allows for the inclusion of groups (modules) and levels (hierarchies) of agent groups. Increases synergy of Networks and ABMs by allowing users to dynamically change their schedule based on underlying complex network of agent population [Detailed Description](https://github.com/tpike3/multilevel_mesa/blob/master/README.md)
 * [Example Implementations](https://github.com/tpike3/SugarScape)
-* [Multi-level Mesa Paper](https://arxiv.org/abs/1904.08315)
+* **Paper**: [Multi-level Mesa](https://arxiv.org/abs/1904.08315)
 * **Author(s)**: Tom Pike
