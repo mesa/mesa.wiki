@@ -1,13 +1,12 @@
+## [Mesa-Geo](https://github.com/Corvince/mesa-geo)
+* **Field**: GIS
+* **Overview**: mesa-geo implements a GeoSpace that can host GIS-based GeoAgents, which are like normal Agents, except they have a shape attribute that is a Shapely object. [Detailed Description ](https://github.com/Corvince/mesa-geo/blob/master/README.md)
+* **Author(s)**: Corvince
+
 ## [Economics Agent Resource toolKit](https://github.com/econ-ark)
 * **Field**: Economics
 * **Overview**: A library of economic tools to support agent based models. [Detailed Description ](https://github.com/econ-ark/HARK/blob/master/README.md)
 * **Author(s)**: Chris Carroll, Matthew White, Nathan Palmer, David Low, Alexander Kaufman
-
-## [Bilateral Shapley Value](https://github.com/tpike3/bilateralshapley)
-* **Field**: Coalition Game Theory
-* **Overview**: An algorithm for forming agents into coalitions. [Detailed Description](https://github.com/tpike3/bilateralshapley/blob/master/README.md)
-* **Paper**: [Integrating Computational Tools into Foreign Policy: Introducing Mesa Packages with a Coalition Algorithm](https://www.ipsonet.org/publications/open-access/policy-and-complex-systems/policy-and-complex-systems-volume-4-number-2-fall-2018)
-* **Author(s)**: Tom Pike
 
 ## [Multi-Level Mesa](https://github.com/tpike3/multilevel_mesa)
 * **Field**: Complex Adaptive Systems
@@ -15,3 +14,10 @@
 * [Example Implementations](https://github.com/tpike3/SugarScape)
 * **Paper**: [Multi-level Mesa](https://arxiv.org/abs/1904.08315)
 * **Author(s)**: Tom Pike
+
+## [Bilateral Shapley Value](https://github.com/tpike3/bilateralshapley)
+* **Field**: Coalition Game Theory
+* **Overview**: An algorithm for forming agents into coalitions. [Detailed Description](https://github.com/tpike3/bilateralshapley/blob/master/README.md)
+* **Paper**: [Integrating Computational Tools into Foreign Policy: Introducing Mesa Packages with a Coalition Algorithm](https://www.ipsonet.org/publications/open-access/policy-and-complex-systems/policy-and-complex-systems-volume-4-number-2-fall-2018)
+* **Author(s)**: Tom Pike
+
