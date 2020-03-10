@@ -1,3 +1,5 @@
+**The following publications use Mesa to build a model. **
+
 Anatolitis, Vasilios, and Marijke Welisch. 2017. “Putting Renewable Energy Auctions into Action – An Agent-Based Model of Onshore Wind Power Auctions in Germany.” Energy Policy 110 (November): 394–402. https://doi.org/10.1016/j.enpol.2017.08.024.
 
 Aznar Delgado, Pablo. 2017. “Design and Development of an Agent-Based Social Simulation Visualization Tool for Indoor Crowd Analytics Based on the Library Three.Js.” Info:eu-repo/semantics/bachelorThesis. 2017. http://oa.upm.es/47521/.
@@ -59,3 +61,6 @@ Tashakor, Ghazal, and Remo Suppi. 2019a. “Agent-Based Model for Tumour-Analysi
 Viet, Nguyen Quoc, Behzad Behdani, and Jacqueline Bloemhof. 2019. “Data-Driven Process Redesign: Anticipatory Shipping in Agro-Food Supply Chains.” International Journal of Production Research 0 (0): 1–17. https://doi.org/10.1080/00207543.2019.1629673.
 
 Zintgraf, Luisa M, Edgar A Lopez-Rojas, Diederik M Roijers, and Ann Nowé. 2017. “MULTIMAUS: A MULTI-MODAL AUTHENTICATION SIMULATOR FOR FRAUD DETECTION RESEARCH,” September, 10.
+
+More: https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4369546166472446068
+^^ Not all the citations in that list directly use Mesa to build models. Some just cite the initial Mesa paper. 
