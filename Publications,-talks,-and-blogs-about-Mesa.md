@@ -1,4 +1,6 @@
-**The following publications use Mesa to build a model.**
+## Publications
+
+The following publications use Mesa to build a model.**
 
 Anatolitis, Vasilios, and Marijke Welisch. 2017. “Putting Renewable Energy Auctions into Action – An Agent-Based Model of Onshore Wind Power Auctions in Germany.” Energy Policy 110 (November): 394–402. https://doi.org/10.1016/j.enpol.2017.08.024.
 
@@ -63,4 +65,18 @@ Viet, Nguyen Quoc, Behzad Behdani, and Jacqueline Bloemhof. 2019. “Data-Driven
 Zintgraf, Luisa M, Edgar A Lopez-Rojas, Diederik M Roijers, and Ann Nowé. 2017. “MULTIMAUS: A MULTI-MODAL AUTHENTICATION SIMULATOR FOR FRAUD DETECTION RESEARCH,” September, 10.
 
 More: https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4369546166472446068
-^^ Not all the citations in that list directly use Mesa to build models. Some just cite the initial Mesa paper. 
+
+^^ Not all the citations in that list directly use Mesa to build models. Some just cite the initial Mesa paper.
+
+This page is used to collect mentions of Mesa in the wild. Citation style id Chicago Manual Style. Publications are in order of date, with the most recent at the top of each category. This is so the most relevant information can be found first. 
+
+## Talks 
+
+### 2016
+Kazil, Jacqueline. 2016. [“Agent-Based Modeling in Python.”](https://pydata.org/dc2016/speaker/profile/39/) presented at the [PyData DC 2016](https://pydata.org/dc2016/), McLean, VA, October 8. https://www.youtube.com/watch?v=bjjoHji8KUQ.
+
+
+## Blog posts
+
+### 2017
+Wassermann, Sophia N. 2017. “Summer of Data Science June Update: A Greek Tragedy.” Personal blog. Sophia N. Wassermann. June 26. https://sowasser.com/summer-of-data-science-june-update/. 
