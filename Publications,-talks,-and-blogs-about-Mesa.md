@@ -1,6 +1,6 @@
 ## Publications
 
-The following publications use Mesa to build a model.**
+**The following publications use Mesa to build a model.**
 
 Anatolitis, Vasilios, and Marijke Welisch. 2017. “Putting Renewable Energy Auctions into Action – An Agent-Based Model of Onshore Wind Power Auctions in Germany.” Energy Policy 110 (November): 394–402. https://doi.org/10.1016/j.enpol.2017.08.024.
 
@@ -68,7 +68,6 @@ More: https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4369546166472446068
 
 ^^ Not all the citations in that list directly use Mesa to build models. Some just cite the initial Mesa paper.
 
-This page is used to collect mentions of Mesa in the wild. Citation style id Chicago Manual Style. Publications are in order of date, with the most recent at the top of each category. This is so the most relevant information can be found first. 
 
 ## Talks 
 
