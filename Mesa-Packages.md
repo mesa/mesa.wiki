@@ -1,7 +1,7 @@
 ##[Mesa-SIR](https://github.com/metalcorebear/Mesa-SIR)
 * **FIELD**: Epidemics
 * **Overview**: Provide core functions for a Susceptible-Infected-Recovery ABM. [Detailed Description](https://github.com/metalcorebear/Mesa-SIR)
-* [Example Implementations](https://github.com/metalcorebear/COVID-Agent-Based-Model)
+* [Example Implementation](https://github.com/metalcorebear/COVID-Agent-Based-Model)
 * **Author(s)**: Mark Bailey and Tom Pike
 
 ## [Mesa-Geo](https://github.com/Corvince/mesa-geo)
