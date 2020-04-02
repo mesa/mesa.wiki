@@ -1,3 +1,9 @@
+##[Mesa-SIR](https://github.com/metalcorebear/Mesa-SIR)
+* **FIELD**: Epidemics
+* **Overview**: Provide core functions for a Susceptible-Infected-Recovery ABM. [Detailed Description](https://github.com/metalcorebear/Mesa-SIR)
+* [Example Implementations](https://github.com/metalcorebear/COVID-Agent-Based-Model)
+* **Author(s)**: Mark Bailey and Tom Pike
+
 ## [Mesa-Geo](https://github.com/Corvince/mesa-geo)
 * **Field**: GIS
 * **Overview**: Mesa-geo implements a GeoSpace that can host GIS-based GeoAgents, which are like normal Agents, except they have a shape attribute that is a Shapely object. [Detailed Description ](https://github.com/Corvince/mesa-geo/blob/master/README.md)
