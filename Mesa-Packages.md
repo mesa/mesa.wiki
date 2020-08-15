@@ -14,6 +14,11 @@
 * **Overview**: A library of economic tools to support agent based models. [Detailed Description ](https://github.com/econ-ark/HARK/blob/master/README.md)
 * **Author(s)**: Chris Carroll, Matthew White, Nathan Palmer, David Low, Alexander Kaufman
 
+## [Agent Based Computational Economy Platform](https://github.com/DavoudTaghawiNejad/abce)
+* **Field**: Economics
+* **Overview**: abcEconomics is a Python based modeling platform for economic simulations. abcEconomics comes with standard functions to simulations of trade, production and consumption. The modeler can concentrate on implementing the logic and decisions of an agents; abcEconomics takes care of all exchange of goods and production and consumption [Detailed Description ](https://github.com/DavoudTaghawiNejad/abce/blob/master/README.rst)
+* **Author(s)**: Davoud Taghawi-Nejad
+
 ## [Multi-Level Mesa](https://github.com/tpike3/multilevel_mesa)
 * **Field**: Complex Adaptive Systems
 * **Overview**: A Mesa extension which allows for the inclusion of groups (modules) and levels (hierarchies) of agent groups. Increases synergy of Networks and ABMs by allowing users to dynamically change their schedule based on underlying complex network of agent population [Detailed Description](https://github.com/tpike3/multilevel_mesa/blob/master/README.md)
