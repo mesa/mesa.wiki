@@ -1,5 +1,7 @@
 ## Publications
 
+_last updated: March 12_
+
 **The following publications use Mesa to build a model.**
 
 Anatolitis, Vasilios, and Marijke Welisch. 2017. “Putting Renewable Energy Auctions into Action – An Agent-Based Model of Onshore Wind Power Auctions in Germany.” Energy Policy 110 (November): 394–402. https://doi.org/10.1016/j.enpol.2017.08.024.
