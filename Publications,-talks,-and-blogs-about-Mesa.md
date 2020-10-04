@@ -66,8 +66,6 @@ Zintgraf, Luisa M, Edgar A Lopez-Rojas, Diederik M Roijers, and Ann Nowé. 2017.
 
 More: https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4369546166472446068
 
-^^ Not all the citations in that list directly use Mesa to build models. Some just cite the initial Mesa paper.
-
 
 ## Talks 
 
