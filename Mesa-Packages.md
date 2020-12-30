@@ -1,17 +1,19 @@
+
 ## [mesa-viz](https://github.com/Corvince/mesa-viz)
 * **Field**: All
-* **Overview**: "This package provides an alternative visualization server for ABMs created with Mesa. The goal is to produce simple charts as easy as possible, while allowing full customization and providing two-way interactions between models and their visualizations."
+* **Overview**: This package provides an alternative visualization server for ABMs created with Mesa. The goal is to produce simple charts as easy as possible, while allowing full customization and providing two-way interactions between models and their visualizations.
+* **Author(s)**: Corvince
+
+## [Mesa-Geo](https://github.com/Corvince/mesa-geo)
+* **Field**: GIS
+* **Overview**: Mesa-geo implements a GeoSpace that can host GIS-based GeoAgents, which are like normal Agents, except they have a shape attribute that is a Shapely object. [Detailed Description ](https://github.com/Corvince/mesa-geo/blob/master/README.md)
+* **Author(s)**: Corvince
 
 ## [Mesa-SIR](https://github.com/metalcorebear/Mesa-SIR)
 * **Field**: Epidemics
 * **Overview**: Provide core functions for a Susceptible-Infected-Recovery ABM. [Detailed Description](https://github.com/metalcorebear/Mesa-SIR)
 * [Example Implementation](https://github.com/metalcorebear/COVID-Agent-Based-Model)
 * **Author(s)**: Mark Bailey and Tom Pike
-
-## [Mesa-Geo](https://github.com/Corvince/mesa-geo)
-* **Field**: GIS
-* **Overview**: Mesa-geo implements a GeoSpace that can host GIS-based GeoAgents, which are like normal Agents, except they have a shape attribute that is a Shapely object. [Detailed Description ](https://github.com/Corvince/mesa-geo/blob/master/README.md)
-* **Author(s)**: Corvince
 
 ## [Economics Agent Resource toolKit](https://github.com/econ-ark)
 * **Field**: Economics
