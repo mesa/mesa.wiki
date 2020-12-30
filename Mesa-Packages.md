@@ -1,3 +1,7 @@
+## [mesa-viz](https://github.com/Corvince/mesa-viz)
+* **Field**: All
+* **Overview**: "This package provides an alternative visualization server for ABMs created with Mesa. The goal is to produce simple charts as easy as possible, while allowing full customization and providing two-way interactions between models and their visualizations."
+
 ## [Mesa-SIR](https://github.com/metalcorebear/Mesa-SIR)
 * **Field**: Epidemics
 * **Overview**: Provide core functions for a Susceptible-Infected-Recovery ABM. [Detailed Description](https://github.com/metalcorebear/Mesa-SIR)
