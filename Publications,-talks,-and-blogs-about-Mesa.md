@@ -1,6 +1,6 @@
 ## Publications
 
-_last updated: March 12_
+_last updated: March 12, 2020_
 
 **The following publications use Mesa to build a model.**
 
