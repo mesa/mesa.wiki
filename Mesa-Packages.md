@@ -38,3 +38,10 @@
 * **Paper**: [Integrating Computational Tools into Foreign Policy: Introducing Mesa Packages with a Coalition Algorithm](https://www.ipsonet.org/publications/open-access/policy-and-complex-systems/policy-and-complex-systems-volume-4-number-2-fall-2018)
 * **Author(s)**: Tom Pike
 
+# Archived work
+
+## [SOBA](https://github.com/gsi-upm/soba)
+* **Field**: Interior simulations
+* **Overview**: [SOBA](https://github.com/gsi-upm/soba) (Simulation of Occupancy Based on Agents) is a tool of simulation of occupancy in buildings implemented in [Python](http://www.python.org/). [Detailed Description](https://soba.readthedocs.io/en/latest/sobaoverview.html)
+* **Paper**: [Design and implementation of an agent-based social simulation model of energy related occupant behaviour in buildings](https://oa.upm.es/47517/)
+* **Author(s)**: [Eduardo Merino](https://github.com/merinom)
