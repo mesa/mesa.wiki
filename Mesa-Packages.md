@@ -1,7 +1,7 @@
 ## [Mesa-Geo](https://github.com/Corvince/mesa-geo)
 * **Field**: GIS
 * **Overview**: Mesa-geo implements a GeoSpace that can host GIS-based GeoAgents, which are like normal Agents, except they have a shape attribute that is a Shapely object. [Detailed Description ](https://github.com/Corvince/mesa-geo/blob/master/README.md)
-* **Author(s)**: Corvince
+* **Author(s)**: Corvince, wang-boyu
 
 ## [mesa-replay](https://github.com/Logende/mesa-replay)
 * **Field**: All
@@ -11,7 +11,7 @@
 ## [mesa-viz](https://github.com/Corvince/mesa-viz)
 * **Field**: All
 * **Overview**: This package provides an alternative visualization server for ABMs created with Mesa. The goal is to produce simple charts as easy as possible, while allowing full customization and providing two-way interactions between models and their visualizations.
-* **Author(s)**: Corvince
+* **Author(s)**: Corvince, 
 
 ## [Mesa-SIR](https://github.com/metalcorebear/Mesa-SIR)
 * **Field**: Epidemics
