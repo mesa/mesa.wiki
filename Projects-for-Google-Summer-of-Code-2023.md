@@ -31,6 +31,6 @@ These ideas were pitched, but were left on the cutting room floor. It is possibl
 
 * Pure python front end. The idea was to have an option so users could demo their model in python (plotly, matplotlib, bokeh etc) so if they wanted to alter their interactive but weren't proficient as js then they would have more capability to do so. 
 * Extend cacheable start from @logende. More information: https://github.com/projectmesa/mesa/issues/1393 
-* Network based scheduler at multiple levels using hypergraphs (refactor of multi-level mesa)
-* Create data pipelines for synthetic pop creation/ landscape etc 
+* Network based scheduler at multiple levels using hypergraphs (refactor of [multi-level mesa](https://github.com/projectmesabehaviors/multilevel_mesa))
+* Create data pipelines for synthetic pop creation/ landscape etc [cropyield](https://github.com/projectmesadata/cropyield); [synthetic population](https://github.com/projectmesadata/syntheticpopulation)
 * Replace/experience using Protocol buffers when passing messages between the front and back ends. An example can be found in [Streamlit](https://github.com/streamlit/streamlit/tree/develop/proto/streamlit/proto) which also uses Tornado.
