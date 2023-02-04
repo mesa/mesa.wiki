@@ -25,9 +25,9 @@ The ideas below are in no particular order, but open to discussion. We should di
     * https://github.com/projectmesa/mesa/issues/798 
 
 
-# Ideas on the cutting room floor 
+# Nascent Ideas
 
-These ideas were pitched, but were left on the cutting room floor. It is possible to bring these back to consideration if you feel passionate about them. 
+These ideas were pitched, but did not make the final cut. It is possible to bring these back to consideration if you feel passionate about them. 
 
 Engineering advisor lead: @tpike3
 
