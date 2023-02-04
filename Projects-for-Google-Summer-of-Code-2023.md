@@ -28,9 +28,9 @@ The ideas below are in no particular order, but open to discussion. We should di
     * https://github.com/projectmesa/mesa/issues/798 
 
 
-# Nascent Ideas
+# Additional Ideas
 
-These ideas were pitched, but did not make the final cut. It is possible to bring these back to consideration if you feel passionate about them. 
+These ideas were pitched, but did not make the top 3. They can be considered if you are interested in them.  
 
 Engineering advisor lead: @tpike3
 
