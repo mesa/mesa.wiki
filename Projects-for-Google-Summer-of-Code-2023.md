@@ -29,6 +29,8 @@ The ideas below are in no particular order, but open to discussion. We should di
 
 These ideas were pitched, but were left on the cutting room floor. It is possible to bring these back to consideration if you feel passionate about them. 
 
+Engineering advisor lead: @tpike3
+
 * Pure python front end. The idea was to have an option so users could demo their model in python (plotly, matplotlib, bokeh etc) so if they wanted to alter their interactive but weren't proficient as js then they would have more capability to do so. 
 * Extend cacheable start from @logende. More information: https://github.com/projectmesa/mesa/issues/1393 
 * Network based scheduler at multiple levels using hypergraphs (refactor of [multi-level mesa](https://github.com/projectmesabehaviors/multilevel_mesa))
