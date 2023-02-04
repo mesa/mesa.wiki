@@ -17,9 +17,11 @@ The ideas below are in no particular order, but open to discussion. We should di
   * Engineering advisor leads: @boyu @jackiekazil 
   * Related: https://github.com/projectmesa/mesa/discussions/1042 
 
-* **Implement a Cythonized Mesa.** @rht and @tortar have been working on a version on an experiment of this. In early trials there have been some speed improvements in one example, but this needs a more holistic look at and testing.
+* **Implement a Cythonized Mesa.** @rht and @tortar have been working on a version on an experiment of this. In early trials there have been some speed improvements in one example, but this needs a more holistic look at and testing. 
 
   * Engineering advisor lead: @rht 
+  * Proposed student @tortar
+  * Initial example: https://github.com/rht/mesa-perf 
   * Related: 
     * https://github.com/projectmesa/mesa/search?q=Cython&type=discussions
     * https://github.com/projectmesa/mesa/issues/882
