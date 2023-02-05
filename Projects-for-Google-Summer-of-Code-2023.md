@@ -34,7 +34,12 @@ These ideas were pitched, but did not make the top 3. They can be considered if 
 
 Engineering advisor lead: @tpike3
 
-* Pure python front end. The idea was to have an option so users could demo their model in python (plotly, matplotlib, bokeh etc) so if they wanted to alter their interactive but weren't proficient as js then they would have more capability to do so. 
+* Pure python front end. The idea was to have an option so users could demo their model in python (dash, plotly, matplotlib, bokeh etc) so if they wanted to alter their interactive but weren't proficient as js then they would have more capability to do so. 
+     - Must be able to plot agents and landscape items (e.g. walls) dynamically. This should include changing agents being able to change colors as well as tooltips to provide agent information is user mouse overs agent.
+     - Must allow for multiple types of graphic visualizations (histograms, line plots etc). That dynamically update based on data collection form the model. 
+    -  Must allow user to select where items, such as plots and landscape, go in model visualization
+    -  Must allow for users to start, stop and reset model form the interface
+    -  Can allow for parameter entry and rest of model.    
 * Extend cacheable start from @logende. More information: https://github.com/projectmesa/mesa/issues/1393 
 * Network based scheduler at multiple levels using hypergraphs (refactor of [multi-level mesa](https://github.com/projectmesabehaviors/multilevel_mesa))
 * Create data pipelines for synthetic pop creation/ landscape etc [cropyield](https://github.com/projectmesadata/cropyield); [synthetic population](https://github.com/projectmesadata/syntheticpopulation)
