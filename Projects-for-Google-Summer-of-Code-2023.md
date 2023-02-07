@@ -4,17 +4,20 @@
 The ideas below are in no particular order, but open to discussion. We should discuss which one or two we would like to pitch. 
 
 * **Ability for jupyter interactions.** This has been a long standing desire to have as a part of Mesa. There have been a couple of discussions and attempts around this, but nothing that has solidified. We believe it will make it far easier to do Mesa GUI everywhere, because Jupyter instances are far more ubiquitous than Heroku-like web hosting services.
-  * Engineering advisor leads: @rht
-  * Related:
+  
+* Engineering advisor leads: @rht
+
+* Related:
     * https://github.com/projectmesa/mesa/issues/1393
     * https://github.com/projectmesa/mesa/issues/1263 
 
-* **Integrate a reinforcement learning library into Mesa.** This would probably be a MARL or pygmy integration, but maybe it is something else. More research needs to be done. 
-  * There are a few Python frameworks worth comparing to: 
+* **Integrate a reinforcement learning library into Mesa.** One of the first reinforcement learning models was the ABM El Farol Bar model. Multi-Agent RL (MARL) is a fundamental way to develop agent behaviors to uncover the dynamics of complex systems. Mesa would like an extension that allows users to easily integrate Python's reinforcement learning libraries (e.g. KerasRL, OpenAIbaselines, Open AI Gym, TFAgents etc) into agent evolution. 
+   
+  * There are a few Python MARL frameworks worth comparing to: 
     * https://github.com/Farama-Foundation/PettingZoo
     * https://github.com/mohammadasghari/dqn-multi-agent-rl 
     * https://github.com/instadeepai/Mava 
-  * Engineering advisor leads: @boyu @jackiekazil 
+  * Engineering advisor leads: @boyu @jackiekazil @tpike3 
   * Related: https://github.com/projectmesa/mesa/discussions/1042 
 
 * **Implement a Cythonized Mesa.** @rht and @tortar have been working on a version on an experiment of this. In early trials there have been some speed improvements in one example, but this needs a more holistic look at and testing. 
