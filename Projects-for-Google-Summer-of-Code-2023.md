@@ -3,7 +3,7 @@
 
 The ideas below are in no particular order, but open to discussion. We should discuss which one or two we would like to pitch. 
 
-* **Ability for jupyter interactions.** This has been a long standing desire to have as a part of Mesa. There have been a couple of discussions and attempts around this, but nothing that has solidified. We believe it will make it far easier to do Mesa GUI everywhere, because Jupyter instances are far more ubiquitous than Heroku-like web hosting services.
+* **Ability for jupyter interactions.** This has been a long standing desire to have as a part of Mesa. There have been a couple of discussions and attempts around this, but nothing that has solidified. We believe it will make it far easier to do Mesa GUI everywhere, because in the context of research ecosystem, Jupyter instances are far more ubiquitous than Heroku-like web hosting services.
   
 * Engineering advisor leads: @rht
 
