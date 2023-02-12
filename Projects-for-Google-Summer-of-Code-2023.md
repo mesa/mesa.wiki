@@ -3,16 +3,31 @@
 
 The ideas below are in no particular order, but open to discussion. We should discuss which one or two we would like to pitch. 
 
-* **Ability for jupyter interactions.** This has been a long standing desire to have as a part of Mesa. There have been a couple of discussions and attempts around this, but nothing that has solidified. We believe it will make it far easier to do Mesa GUI everywhere, because in the context of research ecosystem, Jupyter instances are far more ubiquitous than Heroku-like web hosting services.
-  
-* Engineering advisor leads: @rht
+### Add ability for jupyter interactions.
+This has been a long standing desire to have as a part of Mesa. There have been a couple of discussions and attempts around this, but nothing that has solidified. We believe it will make it far easier to do Mesa GUI everywhere, because in the context of research ecosystem, Jupyter instances are far more ubiquitous than Heroku-like web hosting services.
+ 
+  * Expected outcomes:
+    1. Review the history around and interview users to discuss how they would most like to use this functionality. Would they like a complete embedding of all components or some subset of components. Propose what juptyer interactions would look like. 
+    1. Work with the development team on a plan of attack for the jupyter notebook integration.
+    1. Build out jupyter embedding according to the identified requirements in the previous step. 
+  * Difficulty: moderate/hard
+  * Proposed student: TBD
+  * Helpful experience: IPython, ZeroMQ, Tornado, jQuery, Bootstrap
+  * Engineering advisor leads: @rht, @jackiekazil
+  * Related:
+      * https://github.com/projectmesa/mesa/issues/1393
+      * https://github.com/projectmesa/mesa/issues/1263 
 
-* Related:
-    * https://github.com/projectmesa/mesa/issues/1393
-    * https://github.com/projectmesa/mesa/issues/1263 
+### Integrate a reinforcement learning library into Mesa.
+One of the first reinforcement learning models was the ABM El Farol Bar model. Multi-Agent RL (MARL) is a fundamental way to develop agent behaviors to uncover the dynamics of complex systems. Mesa would like an extension that allows users to easily integrate Python's reinforcement learning libraries (e.g. KerasRL, OpenAIbaselines, Open AI Gym, TFAgents etc) into agent evolution. 
 
-* **Integrate a reinforcement learning library into Mesa.** One of the first reinforcement learning models was the ABM El Farol Bar model. Multi-Agent RL (MARL) is a fundamental way to develop agent behaviors to uncover the dynamics of complex systems. Mesa would like an extension that allows users to easily integrate Python's reinforcement learning libraries (e.g. KerasRL, OpenAIbaselines, Open AI Gym, TFAgents etc) into agent evolution. 
-   
+  * Expected outcomes: 
+    1. The landscape of RL libraries is researched. The most viable libraries are identified. A plan to integrate is created. 
+    2. The integration plan is executed. The result is an example model that shows an integration as well as any additional code outside of the model to support it. The additional code should be abstracted for others to apply to their own research.
+    3. Stretch goal: Metrics for measuring model results.
+  * Difficulty: moderate - some knowledge of ML is needed. We can advise on simple ABM models to construct to demonstrate the functionality.
+  * Proposed student: TBD
+  * Helpful experience: Knowledge of reinforcement learning and machine learning. 
   * There are a few Python MARL frameworks worth comparing to: 
     * https://github.com/Farama-Foundation/PettingZoo
     * https://github.com/mohammadasghari/dqn-multi-agent-rl 
@@ -20,7 +35,8 @@ The ideas below are in no particular order, but open to discussion. We should di
   * Engineering advisor leads: @boyu @jackiekazil @tpike3 
   * Related: https://github.com/projectmesa/mesa/discussions/1042 
 
-* **Implement a Cythonized Mesa.** @rht and @tortar have been working on a version on an experiment of this. In early trials there have been some speed improvements in one example, but this needs a more holistic look at and testing. 
+### Implement a Cythonized Mesa.
+@rht and @tortar have been working on a version on an experiment of this. In early trials there have been some speed improvements in one example, but this needs a more holistic look at and testing. 
   * Expected outcome: a 100% API compatible (or close to it) Cython version of Mesa's space.py and time.py
   * Difficulty: moderate
   * Engineering advisor lead: @rht 
