@@ -39,6 +39,7 @@ One of the first reinforcement learning models was the ABM El Farol Bar model. M
 @rht and @tortar have been working on a version on an experiment of this. In early trials there have been some speed improvements in one example, but this needs a more holistic look at and testing. 
   * Expected outcome: a 100% API compatible (or close to it) Cython version of Mesa's space.py and time.py
   * Difficulty: moderate
+  * Project length: 175 hours
   * Engineering advisor lead: @rht 
   * Proposed student @tortar
   * Helpful experience:
