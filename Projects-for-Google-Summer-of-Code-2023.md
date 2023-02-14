@@ -11,6 +11,7 @@ This has been a long standing desire to have as a part of Mesa. There have been 
     1. Work with the development team on a plan of attack for the jupyter notebook integration.
     1. Build out jupyter embedding according to the identified requirements in the previous step. 
   * Difficulty: moderate/hard
+  * Project length: 350 hours
   * Proposed student: TBD
   * Helpful experience: IPython, ZeroMQ, Tornado, jQuery, Bootstrap
   * Engineering advisor leads: @rht, @jackiekazil
@@ -26,6 +27,7 @@ One of the first reinforcement learning models was the ABM El Farol Bar model. M
     2. The integration plan is executed. The result is an example model that shows an integration as well as any additional code outside of the model to support it. The additional code should be abstracted for others to apply to their own research.
     3. Stretch goal: Metrics for measuring model results.
   * Difficulty: moderate - some knowledge of ML is needed. We can advise on simple ABM models to construct to demonstrate the functionality.
+  * Project length: 175 hours
   * Proposed student: TBD
   * Helpful experience: Knowledge of reinforcement learning and machine learning. 
   * There are a few Python MARL frameworks worth comparing to: 
