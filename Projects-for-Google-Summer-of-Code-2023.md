@@ -65,17 +65,37 @@ Engineering advisor lead: @tpike3
      - Must allow for multiple types of graphic visualizations (histograms, line plots etc). That dynamically update based on data collection form the model. 
     -  Must allow user to select where items, such as plots and landscape, go in model visualization
     -  Must allow for users to start, stop and reset model form the interface
-    -  Can allow for parameter entry and reset of model.    
+    -  Can allow for parameter entry and reset of model. 
+
+     * Difficulty: moderate/hard
+     * Project length: 350 hours
+     * Proposed student: TBD
+     * Helpful experience: Ipython, Matplotlib, Dash, Streamlit, Gradio or Similar  
 
 * **Cacheable Models for Replay** The idea is to extend the cacheable start from @logende. More information: https://github.com/projectmesa/mesa/issues/1393 
     - Identify and store critical dynamics of model (critical dynamics can be identified by modeler)
     - Be able to quickly (i.e. there is not a compute time) reply cached model to demonstrate key findings
 
+     * Difficulty: moderate/hard
+     * Project length: 175 hours
+     * Proposed student: TBD
+     * Helpful experience: Memory allocation, compression, data storage  
+
 * **Network based scheduler** Create an activation regime based on a network approach that allows for multiple levels of gent processinf. 
      - A substantive start is multi-level mesa which needs to refactor of [multi-level mesa](https://github.com/projectmesabehaviors/multilevel_mesa))
     - One approach is to use hypergraphs to create agent activation regimes. The concept is a network acts if links in that network are stimulated, resulting in agent action. 
-    - A detailed description of this idea is available through [arxiv - Multi-Level Mesa](https://arxiv.org/ftp/arxiv/papers/1904/1904.08315.pdf)  
+    - A detailed description of this idea is available through [arxiv - Multi-Level Mesa](https://arxiv.org/ftp/arxiv/papers/1904/1904.08315.pdf) 
+
+     * Difficulty: hard
+     * Project length: 350 hours
+     * Proposed student: TBD
+     * Helpful experience: Network Science, Hypergraphs, Dynamic Networks
 
 * **A rich ecosystem of data pipelines** Create data pipelines to help develop more rigorous models faster
     - ABMs are often more effective if they are calibrated to existing realities. A robust ecosystem of data pipelines that can allow users to feed ABMs of interest may prove critical in advancing ABMs as a research tool. 
     - A journal article outlining these ideas is available through the [Simulation Journal - Growing the Simulation Ecosystem](https://arxiv.org/abs/2104.02809). This article describes two prototypes of this ideas with two binder-linked repositories. (1) [synthetic population creation](https://github.com/projectmesadata/syntheticpopulation) and (2) [cropyield](https://github.com/projectmesadata/cropyield).
+
+     * Difficulty: moderate
+     * Project length: 175 hours
+     * Proposed student: TBD
+     * Helpful experience: Familiarity with a potential dataset that can support model development
