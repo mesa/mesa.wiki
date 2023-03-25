@@ -43,7 +43,7 @@ One of the first reinforcement learning models was the ABM El Farol Bar model. M
   * Difficulty: moderate
   * Project length: 175 hours
   * Engineering advisor lead: @rht 
-  * Proposed student @tortar
+  * Proposed student: TBD
   * Helpful experience:
     * Knowledge of Cython
     * Profiling CPython/Cython code in general
