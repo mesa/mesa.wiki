@@ -70,7 +70,8 @@ Engineering advisor lead: @tpike3
      * Difficulty: moderate/hard
      * Project length: 350 hours
      * Proposed student: TBD
-     * Helpful experience: Ipython, Matplotlib, Dash, Streamlit, Gradio or Similar  
+     * Helpful experience: Ipython, Matplotlib, Dash, Streamlit, Gradio or Similar
+     * Related: https://github.com/projectmesa/mesa/discussions/1622
 
 * **Cacheable Models for Replay** The idea is to extend the cacheable start from @logende. More information: https://github.com/projectmesa/mesa/issues/1393 
     - Identify and store critical dynamics of model (critical dynamics can be identified by modeler)
