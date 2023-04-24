@@ -23,7 +23,7 @@ There are lots of different things to work on depending on your interests or exp
   * Another suggestion is simulating ant colony/colonies (eusociality). It requires a division of labor and stuff - Maybe it should start as a simple mold network in the sense of https://www.wired.com/2010/01/slime-mold-grows-network-just-like-tokyo-rail-system/
 * **[Improving Mesa-Replay](https://github.com/projectmesa/mesa/issues/1633)**
 * **Look at our GSOC idea list** for more in-depth projects -- https://github.com/projectmesa/mesa/wiki/Projects-for-Google-Summer-of-Code-2023 
-* [**Deploy mesa runs to the cloud](https://github.com/projectmesa/mesa/issues/1634)**
+* **[Deploy mesa runs to the cloud](https://github.com/projectmesa/mesa/issues/1634)**
 
 
 
