@@ -6,7 +6,7 @@
 3. [Cacheable Mesa](#cache): Storing results to allow playback and review
 4. [Network Scheduler](#net): Thinking of agents as dynamic adaptive networks
 
-Please feel free to reach via [Mesa's Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) or reach to tpike3@gmu.edu with any questions. 
+Please feel free to reach via [Mesa's Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) or reach out to tpike3@gmu.edu with any questions. 
 
 <a id = "frames"></a>
 ## Mesa Frames
