@@ -1,5 +1,3 @@
-# Below is a list of potential projects for GSOC 2024
-
 **Project List**
 1. [Mesa Frames](#frames): Speeding up Mesa with vector operations
 2. [Mesa Reinforcement](#reinforcement): Integrating RL libraries into Mesa
