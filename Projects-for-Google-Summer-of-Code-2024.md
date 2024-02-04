@@ -26,7 +26,7 @@ Please feel free to reach out to tpike3@gmu.edu with any questions.
 **Rating:** Medium
  
 <a id = "reinforcement"></a>
-## Title: Mesa RL
+## Mesa RL
 
 **Description:**  One of the first reinforcement learning models was the ABM El Farol Bar model. Multi-Agent RL (MARL) is a fundamental way to develop agent behaviors to uncover the dynamics of complex systems. Mesa would like an extension that allows users to easily integrate Python's reinforcement learning libraries (e.g. KerasRL, OpenAIbaselines, Open AI Gym, TFAgents etc) into agent evolution.
 
@@ -46,7 +46,7 @@ Please feel free to reach out to tpike3@gmu.edu with any questions.
 **Rating:** Medium
 
 <a id = "cache"></a>
-## Title: Cacheable Mesa
+## Cacheable Mesa
 
 **Description:**  As ABMs are simulations and often have phase transitions (periods of rapid change to new stable states), being able to go back in time and replay key results would be a great addition to Mesa. Critically, no computation would be needed as the results are stored
 
@@ -62,7 +62,7 @@ Please feel free to reach out to tpike3@gmu.edu with any questions.
 **Rating:** Medium
 
 <a id = "net"></a>
-## **Title: Network Scheduler**
+## Network Scheduler
 
 **Description:**  Create an activation regime based on a network, hypergraph or group theory based approach that allows for multiple levels of agent processing. The idea is dynamic agent groups get , created, destroyed, activated, or go dormant based on interactions with the environment or other agents. A substantive start is [multi-level mesa](https://github.com/projectmesabehaviors/multilevel_mesa) which needs to refactored, with a detailed description of this idea is available through [arxiv - Multi-Level Mesa](https://arxiv.org/ftp/arxiv/papers/1904/1904.08315.pdf)
 
