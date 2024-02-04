@@ -1,7 +1,7 @@
 # Below is a list of potential projects for GSOC 2024
 
 **Table of Contents**
-1. [[Mesa Frames|Title: Mesa Frames]]: Speeding up Mesa with vector operations
+1. [Mesa Frames][#title-mesa-frames]: Speeding up Mesa with vector operations
 2. [[Mesa Reinforcement Learning|Title: Mesa RL]]: Integrating RL libraries into Mesa
 3. [[Cacheable Mesa|Title: Cacheable Mesa]]: Storing results to allow playback and review
 4. [[Network Scheduler|Title: Network Scheduler]]: Thinking of agents as dynamic adaptive networks
