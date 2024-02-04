@@ -1,14 +1,15 @@
 # Below is a list of potential projects for GSOC 2024
 
-**Table of Contents**
-1. [[Mesa Frames|#user-content-title-mesa-frames]]: Speeding up Mesa with vector operations
-2. [[Mesa Reinforcement Learning|Title: Mesa RL]]: Integrating RL libraries into Mesa
-3. [[Cacheable Mesa|Title: Cacheable Mesa]]: Storing results to allow playback and review
-4. [[Network Scheduler|Title: Network Scheduler]]: Thinking of agents as dynamic adaptive networks
+**Project List**
+1. [Mesa Frames](#frames): Speeding up Mesa with vector operations
+2. [Mesa Reinforcement](#reinforcement): Integrating RL libraries into Mesa
+3. [Cacheable Mesa](#cache): Storing results to allow playback and review
+4. [Network Scheduler](#net): Thinking of agents as dynamic adaptive networks
 
 Please feel free to reach out to tpike3@gmu.edu with any questions. 
 
-## Title: Mesa Frames
+<a id = "frames"></a>
+## Mesa Frames
 
 **Description:**  Contributors develop a DataFrame way to conduct vectorized operations as part of agent based modelling to cause significant speed up in Mesa processes. [Initial attempts have shown Polars](https://github.com/projectmesa/mesa/discussions/1939#discussioncomment-8357321) provides significant speed up to Mesa models and can help dramatically improve ABMs in Python.
 
@@ -24,6 +25,7 @@ Please feel free to reach out to tpike3@gmu.edu with any questions.
 
 **Rating:** Medium
  
+<a id = "reinforcement"></a>
 ## Title: Mesa RL
 
 **Description:**  One of the first reinforcement learning models was the ABM El Farol Bar model. Multi-Agent RL (MARL) is a fundamental way to develop agent behaviors to uncover the dynamics of complex systems. Mesa would like an extension that allows users to easily integrate Python's reinforcement learning libraries (e.g. KerasRL, OpenAIbaselines, Open AI Gym, TFAgents etc) into agent evolution.
@@ -43,6 +45,7 @@ Please feel free to reach out to tpike3@gmu.edu with any questions.
 
 **Rating:** Medium
 
+<a id = "cache"></a>
 ## Title: Cacheable Mesa
 
 **Description:**  As ABMs are simulations and often have phase transitions (periods of rapid change to new stable states), being able to go back in time and replay key results would be a great addition to Mesa. Critically, no computation would be needed as the results are stored
@@ -58,7 +61,7 @@ Please feel free to reach out to tpike3@gmu.edu with any questions.
 
 **Rating:** Medium
 
-
+<a id = "net"></a>
 ## **Title: Network Scheduler**
 
 **Description:**  Create an activation regime based on a network, hypergraph or group theory based approach that allows for multiple levels of agent processing. The idea is dynamic agent groups get , created, destroyed, activated, or go dormant based on interactions with the environment or other agents. A substantive start is [multi-level mesa](https://github.com/projectmesabehaviors/multilevel_mesa) which needs to refactored, with a detailed description of this idea is available through [arxiv - Multi-Level Mesa](https://arxiv.org/ftp/arxiv/papers/1904/1904.08315.pdf)
