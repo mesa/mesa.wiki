@@ -19,7 +19,7 @@ Please feel free to reach out via [Mesa's Matrix chat](https://matrix.to/#/#proj
 
 **Size of project:** 175 hours
 
-**Expected mentors:** @rht, @EwoutH,@jackiekazil,@tpike3 
+**Expected mentors:** @rht, @EwoutH,@jackiekazil,@tpike3, @boyu
 
 **Rating:** Medium
  
