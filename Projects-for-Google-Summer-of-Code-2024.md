@@ -46,7 +46,11 @@ Please feel free to reach out via [Mesa's Matrix chat](https://matrix.to/#/#proj
 <a id = "cache"></a>
 ## Cacheable Mesa
 
-**Description:**  As ABMs are simulations and often have phase transitions (periods of rapid change to new stable states), being able to go back in time and replay key results would be a great addition to Mesa. Critically, no computation would be needed as the results are stored
+**Description:**  As ABMs are simulations and often have phase transitions (periods of rapid change to new stable states), being able to go back in time and replay key results would be a great addition to Mesa. Critically, no computation would be needed as the results are stored.
+Prior work/discussions:
+- https://github.com/projectmesa/mesa/issues/1393
+- https://github.com/projectmesa/mesa/issues/574
+- https://github.com/projectmesa/mesa/pull/1933
 
 **Expected Outcomes:** Mesa has an option to caches results, with the options for users to select the critical results they want to cache, so key parts of the simulation can be replayed. 
 
