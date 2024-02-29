@@ -67,7 +67,7 @@ Prior work/discussions:
 <a id = "net"></a>
 ## Network Scheduler
 
-**Description:**  Create an activation regime based on a network, hypergraph or group theory based approach that allows for multiple levels of agent processing. The idea is dynamic agent groups get , created, destroyed, activated, or go dormant based on interactions with the environment or other agents. A substantive start is [multi-level mesa](https://github.com/projectmesabehaviors/multilevel_mesa) which needs to refactored, with a detailed description of this idea is available through [arxiv - Multi-Level Mesa](https://arxiv.org/ftp/arxiv/papers/1904/1904.08315.pdf)
+**Description:**  Create an activation regime based on a network or hypergraph approach with potential inputs from set, group or topology that allows for multiple levels of agent processing. The idea is dynamic agent groups get , created, destroyed, activated, or go dormant based on interactions with the environment or other agents. A substantive start is [multi-level mesa](https://github.com/projectmesabehaviors/multilevel_mesa) which needs to refactored, with a detailed description of this idea is available through [arxiv - Multi-Level Mesa](https://arxiv.org/ftp/arxiv/papers/1904/1904.08315.pdf)
 
 **Expected Outcomes:**  A network activation schedule that Mesa users can leverage in their models. 
 
