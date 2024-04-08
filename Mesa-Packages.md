@@ -1,7 +1,12 @@
-## [Mesa-Geo](https://github.com/Corvince/mesa-geo)
+## [Mesa-Geo](https://github.com/projectmesa/mesa-geo)
 * **Field**: GIS
 * **Overview**: Mesa-geo implements a GeoSpace that can host GIS-based GeoAgents, which are like normal Agents, except they have a shape attribute that is a Shapely object. [Detailed Description ](https://github.com/Corvince/mesa-geo/blob/master/README.md)
 * **Author(s)**: Corvince, wang-boyu
+
+## [Agent Based Social-Ecological Systems](https://absespy.github.io/ABSESpy/)
+* **Field**: Social-Ecological Systems
+* **Overview**: ABSESpy has been designed to be a flexible and easy-to-use framework for agent-based modeling (ABM) of social-ecological systems (SES). It is built on top of the [Mesa](https://github.com/projectmesa/mesa) framework. ABSESpy provides a set of tools and utilities to help users to build, run, and analyze ABM models of SESs. [Detailed Description ](https://absespy.github.io/ABSESpy/home/get_started/)
+* **Author(s)**: Shuang Song
 
 ## [mesa-replay](https://github.com/Logende/mesa-replay)
 * **Field**: All
