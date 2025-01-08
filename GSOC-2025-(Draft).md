@@ -2,15 +2,18 @@
 
 **This is a DRAFT all ideas subject to change** 
 
-## **Visualization Stabilization**
+## Visualization Stabilization
 
-**Summary**  
+**Summary**
+
 Mesa recently transitioned to a new Solara-based visualization system that enables interactive, browser-based model exploration. While the core functionality is in place, there are several opportunities to enhance its robustness, performance, and user experience. This project aims to stabilize and extend Mesa's visualization capabilities, making them more powerful and user-friendly.
 
-**Motivation**  
+**Motivation**
+
 The visualization system is one of Mesa's most important features \- it allows modelers to understand complex emergent behaviors and share their models with others. The recent transition from a Tornado-based system to Solara ([PR \#2263](https://github.com/projectmesa/mesa/pull/2263)) brought modern web technologies and improved interactivity, but also revealed areas needing refinement. A well-functioning visualization system is crucial for Mesa's adoption and usability.
 
-**Historical Context**  
+**Historical Context**
+
 Mesa's visualization evolved significantly:
 
 * Initially used a Tornado-based server system  
@@ -18,7 +21,8 @@ Mesa's visualization evolved significantly:
 * Mesa 3.0 fully transitioned to Solara-based visualization  
 * Recent major improvements include unified plotting backends ([PR \#2430](https://github.com/projectmesa/mesa/pull/2430)) and API refinements ([PR \#2299](https://github.com/projectmesa/mesa/pull/2299))
 
-**Overall Goal**  
+**Overall Goal**
+
 Create a visualization system that is:
 
 * Robust and performant  
@@ -82,19 +86,22 @@ Testing:
 3. Examine the visualization code in [mesa/visualization/solara\_viz.py](https://github.com/projectmesa/mesa/blob/main/mesa/visualization/solara_viz.py)  
 4. Try implementing a small enhancement in one of the example models
 
+## Behavioral Framework
 
-## **Behavioral Framework**
+**Summary**
 
-**Summary**  
 Create a comprehensive behavior and state management framework for Mesa that allows agents to have continuously changing states, perform time-consuming tasks, and make decisions based on established behavioral theories. This project aims to provide Mesa users with powerful tools for creating sophisticated agents that can realistically model both discrete and continuous behaviors while following established behavioral theories.
 
-**Motivation**  
+**Motivation**
+
 Mesa currently lacks first-class support for modeling complex agent behaviors that involve continuous state changes, time-consuming actions, and sophisticated decision-making. This makes it difficult to implement realistic agent behaviors like continuous resource depletion, parallel activities, or adaptive decision-making. By providing a unified framework, we can make it easier for modelers to create more sophisticated and realistic agent behaviors.
 
-**Historical Context**  
+**Historical Context**
+
 Mesa has evolved from simple discrete-time steps to support more flexible timing through the DiscreteEventScheduler. Recent discussions ([\#2529](https://github.com/projectmesa/mesa/discussions/2529), [\#2526](https://github.com/projectmesa/mesa/discussions/2526), [\#2538](https://github.com/projectmesa/mesa/discussions/2538)) and work ([PR \#2547](https://github.com/projectmesa/mesa/pull/2547)) have laid the groundwork for more sophisticated agent modeling capabilities. This project would unify and expand these efforts into a cohesive framework.
 
-**Overall Goal**  
+**Overall Goal**
+
 Create a unified behavioral framework that integrates continuous states, task management, and behavioral decision-making, allowing modelers to create sophisticated agents that can realistically simulate complex real-world behaviors.
 
 **Expected Outcomes**
@@ -166,20 +173,24 @@ Initial Tasks:
 * Join discussions on behavioral framework design  
 * Read up on relevant literature
 
-# **Unifying Geospatial Support in Mesa**
+## Unifying Geospatial Support in Mesa
 
-**Summary**  
+**Summary**
+
 Integrate Mesa-geo's geospatial capabilities directly into Mesa as a `mesa.geo` module, leveraging Mesa's new cell and continuous spaces architecture while preserving GIS functionality. This will simplify dependency management, ensure API consistency, and make spatial modeling more accessible.
 
-**Motivation**  
+**Motivation**
+
 Mesa and Mesa-geo have evolved separately, leading to duplicate implementations and compatibility challenges. As Mesa adopts new space abstractions like the [experimental cell space](https://github.com/projectmesa/mesa/tree/main/mesa/experimental/cell_space) and [reimplements continuous space](https://github.com/projectmesa/mesa/pull/2584), there's an opportunity to unify spatial modeling in Mesa. This would simplify maintenance, ensure consistent APIs, and make GIS features a first-class citizen in Mesa.
 
-**Historical Context**  
+**Historical Context**
+
 Mesa's spatial modeling has evolved significantly. The [current grid system](https://mesa.readthedocs.io/en/stable/apis/space.html) is being replaced by the [experimental cell space system](https://github.com/projectmesa/mesa/tree/main/mesa/experimental/cell_space), which provides more flexibility and better performance.
 
 Mesa-geo was originally developed as a separate package to add GIS capabilities to Mesa. Recent discussions about [moving to a monorepo](https://github.com/projectmesa/mesa/discussions/2330) and the development of Mesa's new [conceptual model of Space](https://github.com/projectmesa/mesa/discussions/2585) suggest the time is right for integration.
 
-**Overall Goal**  
+**Overall Goal**
+
 Create a unified spatial modeling framework in Mesa that handles both regular and geospatial spaces through a consistent API, while maintaining full GIS functionality.
 
 **Expected Outcomes**
@@ -239,15 +250,18 @@ Testing & Quality Assurance:
 * Examine Mesa-geo's [COVID-19 example model](https://mesa-geo.readthedocs.io/en/latest/tutorials/intro_tutorial.html)  
 * Join discussions about [property layers](https://github.com/projectmesa/mesa/issues/2431)
 
-## **Mesa-LLM: Generative Agent-Based Modeling with Large Language Models Empowered Agents**
+## Mesa-LLM: Generative Agent-Based Modeling with Large Language Models Empowered Agents
 
-**Summary**  
+**Summary**
+
 This project aims to integrate large language models (LLMs) as decision-making agents into the Mesa agent-based modeling (ABM) framework. This project will enable more sophisticated, language-driven agent behaviors, allowing researchers to model scenarios involving communication, negotiation, and decision-making influenced by natural language.
 
-**Motivation**  
+**Motivation**
+
 Current implementations of LLM-based agents often require significant manual coding effort and lack a streamlined interface for designing modular agent architectures. By providing an accessible and flexible API, this project will make it easier for researchers and practitioners to develop, test, and iterate on complex LLM-based agents for applications in areas such as collaborative problem-solving, simulation of human-like reasoning, and dynamic decision-making.
 
-**Overall Goal**  
+**Overall Goal**
+
 To design and implement an extension for Mesa that allows users to create LLM-powered agents using a modular and user-friendly approach, by assembling reusable components like planning, memory, and reasoning modules. The extension will enable agents to interact using natural language, process textual data, and make decisions informed by LLM capabilities. The project will design and implement robust APIs, integration tools, and documentation to enable rapid prototyping of agents (e.g., Chain-of-Thought, ReWOO, Tree-of-Thought, etc) using different paradigms (e.g., sequential, class-based, functional approach, etc), facilitating research and experimentation in agent-based modeling and natural language reasoning.
 
 **Expected Outcomes**
@@ -319,21 +333,26 @@ Scientific Contribution
 * Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., ... & Wen, J. (2024). A survey on large language model based autonomous agents. *Frontiers of Computer Science, 18*(6), 186345\. [https://doi.org/10.1007/s11704-024-40231-1](https://doi.org/10.1007/s11704-024-40231-1)
 
 
-## **Core Developer Program**
+## Core Developer Program
 
-**Summary**  
+**Summary**
+
 This role aims to grow a new maintainer for the Mesa project through hands-on involvement in core development activities. The contributor will work across multiple aspects of Mesa's development process, from issue management to code review to infrastructure improvements, while gaining deep knowledge of Mesa's architecture and community.
 
-**Motivation**  
+**Motivation**
+
 Mesa needs active maintainers who can help drive the project forward, support users, review contributions, and guide technical decisions. This role creates a structured path for a motivated contributor to grow into a maintainer position while making meaningful improvements to Mesa's codebase and processes.
 
-**Historical Context**  
+**Historical Context** 
+
 Mesa has grown significantly since its inception, with major developments like [Mesa 3.0](https://mesa.readthedocs.io/en/latest/migration_guide.html#mesa-3-0) and experimental features like [mesa-frames](https://github.com/projectmesa/mesa-frames) showing the project's evolution. As the codebase and user base grow, there's an increasing need for dedicated maintainers who understand both the technical and community aspects of the project.
 
-**Overall Goal**  
+**Overall Goal**
+
 Develop a new core maintainer who can independently drive improvements across Mesa's codebase while actively participating in the project's technical direction and community engagement.
 
-**Expected Outcomes**  
+**Expected Outcomes**
+
 *These are general outlines / examples. Not everything is required, choose in your proposal what you want to focus on\!*
 
 Core Features:
