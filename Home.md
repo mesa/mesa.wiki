@@ -9,6 +9,7 @@ Mesa is an alternative to NetLogo to develop Agent Based Models in Python 3.
 * [Mesa Packages](https://github.com/projectmesa/mesa/wiki/Mesa-Packages)
 
 ## Special events pages
-* [GSOC 2024](https://github.com/projectmesa/mesa/wiki/Projects-for-Google-Summer-of-Code-2024)
-* [GSOC 2023](https://github.com/projectmesa/mesa/wiki/Projects-for-Google-Summer-of-Code-2023)
+* [GSoC 2025 (Draft)](https://github.com/projectmesa/mesa/wiki/GSOC-2025-(Draft))
+* [GSoC 2024](https://github.com/projectmesa/mesa/wiki/Projects-for-Google-Summer-of-Code-2024)
+* [GSoC 2023](https://github.com/projectmesa/mesa/wiki/Projects-for-Google-Summer-of-Code-2023)
 * [PyCon 2023 Sprints](https://github.com/projectmesa/mesa/wiki/Pycon-2023-Mesa-Sprints)
