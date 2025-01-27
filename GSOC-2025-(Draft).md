@@ -1,7 +1,5 @@
 # *Mesa GSoC 2025 idea list*
 
-**This is a DRAFT all ideas subject to change** 
-
 ## Visualization Stabilization
 
 **Summary**
@@ -410,3 +408,83 @@ Testing & Quality Assurance:
 * Join community discussions on [Matrix](https://matrix.to/#/#project-mesa:matrix.org) and [GitHub](https://github.com/projectmesa/mesa/discussions)  
 * Talk to us\!
 
+## **Mesa-frames stabilization**
+
+**Summary**
+
+Mesa-frames has proven to be a powerful extension for Mesa, offering significant performance improvements through vectorized operations on dataframes. This project aims to stabilize Mesa-frames, improve its integration with Mesa's core functionality, and establish it as a production-ready solution for large-scale agent-based modeling.
+
+**Motivation**
+
+Mesa-frames has demonstrated impressive performance gains (up to 200x speedup) by leveraging pandas and polars for vectorized operations. While the initial implementation is promising, there are opportunities to improve stability, expand functionality, and better integrate with Mesa's core features. Making Mesa-frames production-ready would provide the Mesa community with a robust solution for scaling agent-based models to handle thousands or millions of agents efficiently.
+
+**Historical Context**
+
+Mesa-frames was developed in 2024 as a GSoC project to address Mesa's performance limitations with large numbers of agents. Key developments include:
+
+* Initial proof-of-concept showing significant performance gains ([Discussion \#1939](https://github.com/projectmesa/mesa/discussions/1939))  
+* Support for both pandas and polars backends  
+* Integration with Mesa's AgentSet API  
+* Basic implementation of core Mesa functionality
+
+**Overall Goal**
+
+Create a stable, well-tested, and fully-featured version of Mesa-frames that seamlessly integrates with Mesa while maintaining its performance advantages. This includes expanding documentation, improving test coverage, and implementing missing Mesa functionality.
+
+**Expected Outcomes**
+
+Core Features:
+
+1. Address outstanding issues in the [mesa-frames repo](https://github.com/projectmesa/mesa-frames)  
+2. Implement missing Mesa functionality (e.g., PropertyLayers, NetworkGrid support)  
+3. Create a stable release cadence aligned with Mesa's releases  
+4. Improve continuous integration and testing infrastructure
+
+Enhancement & Improvements:
+
+1. Add support for Mesa's experimental cell space ([mesa-frames\#84](https://github.com/projectmesa/mesa-frames/issues/84))  
+2. Implement GPU support through cuDF ([mesa-frames\#19](https://github.com/projectmesa/mesa-frames/issues/19))  
+3. Optimize performance for common agent-based modeling patterns  
+4. Support for discrete event scheduling ([mesa-frames\#10](https://github.com/projectmesa/mesa-frames/issues/10))
+
+Documentation:
+
+1. Expand tutorials with advanced usage examples  
+2. Create migration guides from Mesa to Mesa-frames  
+3. Add performance optimization guidelines  
+4. Document integration patterns with other Mesa extensions
+
+Testing & Quality Assurance:
+
+1. Implement comprehensive test suite covering all features  
+2. Add performance regression tests  
+3. Create benchmarks comparing Mesa and Mesa-frames implementations  
+4. Set up continuous performance monitoring
+
+**Skills Required**
+
+* Required:  
+  * Strong Python programming skills  
+  * Experience with pandas and/or polars  
+  * Understanding of vectorized operations  
+  * Familiarity with agent-based modeling concepts  
+* Preferred:  
+  * Experience with Mesa or similar ABM frameworks  
+  * Knowledge of GPU computing (cuDF)  
+  * Background in performance optimization  
+  * Understanding of continuous integration practices  
+* Level: Medium/Hard
+
+**Size:** 175 / 350 hours
+
+**Mentors**
+
+* Primary: Adam Amer  
+* Backup: TBD
+
+**Getting Started**
+
+1. Review the Mesa-frames [source code](https://github.com/projectmesa/mesa-frames) and [documentation](https://projectmesa.github.io/mesa-frames/)  
+2. Study the [introductory tutorial](https://projectmesa.github.io/mesa-frames/user-guide/2_introductory-tutorial/)  
+3. Examine open issues in the [Mesa-frames repository](https://github.com/projectmesa/mesa-frames/issues)  
+4. Try implementing a simple model using both Mesa and Mesa-frames to understand the differences
