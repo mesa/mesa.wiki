@@ -1,4 +1,14 @@
-# *Mesa GSoC 2025 idea list*
+# Mesa GSoC 2025 Idea List
+Here are our current project ideas for Google Summer of Code 2025 with Mesa:
+
+* [Visualization Stabilization](#visualization-stabilization) - Enhance and stabilize Mesa's new Solara-based visualization system to improve robustness, performance, and user experience.
+* [Behavioral Framework](#behavioral-framework) - Build a comprehensive framework for managing complex agent behaviors, states, and decision-making processes.
+* [Unifying Geospatial Support](#unifying-geospatial-support) - Integrate Mesa-geo's capabilities directly into Mesa as a unified spatial modeling framework.
+* [Mesa-LLM](#mesa-llm-generative-agent-based-modeling-with-large-language-models-empowered-agents) - Create an extension for integrating large language models as decision-making agents in Mesa simulations.
+* [Core Developer Program](#core-developer-program) - Grow a new maintainer for the Mesa project through hands-on involvement in core development activities.
+* [Mesa-frames Stabilization](#mesa-frames-stabilization) - Stabilize and enhance Mesa-frames to provide production-ready support for large-scale agent-based modeling.
+
+Each project includes detailed information about motivation, expected outcomes, required skills, and how to get started. If you have any questions, join out [GSoC chatroom](https://matrix.to/#/#GSoC:matrix.org) on Matrix. To get started with on Mesa itself, read our [Contribution guide](https://github.com/projectmesa/mesa/blob/main/CONTRIBUTING.md#i-have-no-idea-where-to-start) and join our [general Matrix channel](https://matrix.to/#/#project-mesa:matrix.org).
 
 ## Visualization Stabilization
 
