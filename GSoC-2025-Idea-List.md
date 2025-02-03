@@ -452,10 +452,10 @@ Core Features:
 
 Enhancement & Improvements:
 
-1. Add support for Mesa's experimental cell space ([mesa-frames\#84](https://github.com/projectmesa/mesa-frames/issues/84))  
-2. Implement GPU support through cuDF ([mesa-frames\#19](https://github.com/projectmesa/mesa-frames/issues/19))  
+1. Add support for more of Mesa's spaces ([mesa-frames\#6](https://github.com/projectmesa/mesa-frames/issues/6))
+2. Implement GPU support through cuDF ([mesa-frames\#10](https://github.com/projectmesa/mesa-frames/issues/10))
 3. Optimize performance for common agent-based modeling patterns  
-4. Support for discrete event scheduling ([mesa-frames\#10](https://github.com/projectmesa/mesa-frames/issues/10))
+4. Support for discrete event scheduling ([mesa-frames\#9](https://github.com/projectmesa/mesa-frames/issues/9))
 
 Documentation:
 
