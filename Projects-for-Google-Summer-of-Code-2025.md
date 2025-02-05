@@ -1,4 +1,3 @@
-# Mesa GSoC 2025 Project List
 
 1.  [Front End Upgrade](#front-end-upgrade) - Enhance and stabilize Mesa's new Solara-based visualization system to improve robustness, performance, and user experience.
 
