@@ -1,9 +1,9 @@
 
-1.  [Front End Upgrade](#front-end-upgrade) - Enhance and stabilize Mesa's new Solara-based visualization system to improve robustness, performance, and user experience.
+1-  [Front End Upgrade](#front-end-upgrade) - Enhance and stabilize Mesa's new Solara-based visualization system to improve robustness, performance, and user experience.
 
-2. [Mesa-LLM](#mesa-llm-generative-agent-based-modeling-with-large-language-models-empowered-agents) - Create an extension for integrating large language models as decision-making agents in Mesa simulations.
+2- [Mesa-LLM](#mesa-llm-generative-agent-based-modeling-with-large-language-models-empowered-agents) - Create an extension for integrating large language models as decision-making agents in Mesa simulations.
 
-3. [Mesa-Frames Upgrade](#mesa-frames-upgrade) - Stabilize and enhance Mesa-frames to provide production-ready support for large-scale agent-based modeling.
+3- [Mesa-Frames Upgrade](#mesa-frames-upgrade) - Stabilize and enhance Mesa-frames to provide production-ready support for large-scale agent-based modeling.
 
 
 
