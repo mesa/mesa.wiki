@@ -280,6 +280,8 @@ First, if you don't get selected it does not mean your proposal was not awesome 
 
 Second, if you are selected, the typical rhythm is a weekly meetings that alternates between a discussion about what you are specifically working on for your project and the Mesa dev meeting (1230 GMT Tuesday)*. For your project you will be assigned a mentor with back ups, that you can reach out to and meet individually, as well as communicate via chats and GitHub.
 
-Always remeber, the goal primary goal is **not** to complete the expected outcomes (although we will be ecstatic if that happens). The primary goal, in line with GSoC, is to give you development experience and help you gain an understanding of open source coding and community. 
+Always remeber, the goal primary goal is **not** to complete the expected outcomes (although we will be ecstatic if that happens). The primary goal, in line with GSoC, is to give you development experience and help you gain an understanding of open source coding and community.
+
+* Do not worry if you cannot make this times we can work with you 
 
   
