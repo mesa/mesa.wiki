@@ -1,16 +1,35 @@
+## GSoC with Mesa
+
+_Mentoring, Community, and Open Source Collaboration_
+
+**Philosophy**
+
+Based on the dynamics of complex adaptive systems, Mesa assesses the open source community is the most powerful problem solving network in history. By connecting passionate people from across the world to address explore potential solutions through computationally stored knowledge (i.e. code), humanity can solve problems faster and more effectively than ever.  
+
+**Values**
+
+- Be polite, we are all volunteers
+- Everyone has something to learn
+- Be curious, not judgmental
+- Every contributor contributions ebbs and flows, its fine, contribute as you can
+
+**What to Expect**
+
+First, if you don't get selected it does not mean your proposal was not awesome and if you want you can absolutely still contribute. We welcome everyone who wants to participate. If Mesa gets selected this will be our second year, from our first year we were incredibly humbled by the number of proposals and the passion of the people who submitted. It truly hurts to say no to so many exceptional people. 
+
+Second, if you are selected, the typical rhythm is a weekly meetings that alternates between a discussion about what you are specifically working on for your project and the Mesa dev meeting (1230 GMT Tuesday)*. For your project you will be assigned a mentor with back ups, that you can reach out to and meet individually, as well as communicate via chats and GitHub.
+
+Always remeber, the goal primary goal is **not** to complete the expected outcomes (although we will be ecstatic if that happens). The primary goal, in line with GSoC, is to give you development experience and help you gain an understanding of open source coding and community.
+
+* Do not worry if you cannot make this times we can work with you
+
+Explore the projects below to see where your skills and interests might fit in. Please feel free to reach out via [Mesa's Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) or via email to [tpike3@gmu.edu](mailto:tpike3@gmu.edu) with any questions.
 
 1-  [Front End Upgrade](#front-end-upgrade) - Enhance and stabilize Mesa's new Solara-based visualization system to improve robustness, performance, and user experience.
 
 2- [Mesa-LLM](#mesa-llm-generative-agent-based-modeling-with-large-language-models-empowered-agents) - Create an extension for integrating large language models as decision-making agents in Mesa simulations.
 
 3- [Mesa-Frames Upgrade](#mesa-frames-upgrade) - Stabilize and enhance Mesa-frames to provide production-ready support for large-scale agent-based modeling.
-
-
-
-[Mesa Mentoring](#mesa-mentoring) - A description of what to expect in Mesa's approach to mentoring through the GSoC program
-
-Please feel free to reach out via [Mesa's Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) or via email to [tpike3@gmu.edu](mailto:tpike3@gmu.edu) with any questions.
-
 
 ***
 ## Front End Upgrade
@@ -260,28 +279,5 @@ Testing & Quality Assurance:
 * Study the [introductory tutorial](https://projectmesa.github.io/mesa-frames/user-guide/2_introductory-tutorial/)  
 * Examine open issues in the [Mesa-frames repository](https://github.com/projectmesa/mesa-frames/issues)  
 * Try implementing a simple model using both Mesa and Mesa-frames to understand the differences
-
-
-***
-
-## Mesa Mentoring
-
-**Philosophy:** Based on the dynamics of complex adaptive systems, Mesa assesses the open source community is the most powerful problem solving network in history. By connecting passionate people from across the world to address explore potential solutions through computationally stored knowledge (i.e. code), humanity can solve problems faster and more effectively than ever.  
-
-**Values:** 
-- Be polite, we are all volunteers
-- Everyone has something to learn
-- Be curious, not judgmental
-- Every contributor contributions ebbs and flows, its fine, contribute as you can
-
-**What to Expect:**
-
-First, if you don't get selected it does not mean your proposal was not awesome and if you want you can absolutely still contribute. We welcome everyone who wants to participate. If Mesa gets selected this will be our second year, from our first year we were incredibly humbled by the number of proposals and the passion of the people who submitted. It truly hurts to say no to so many exceptional people. 
-
-Second, if you are selected, the typical rhythm is a weekly meetings that alternates between a discussion about what you are specifically working on for your project and the Mesa dev meeting (1230 GMT Tuesday)*. For your project you will be assigned a mentor with back ups, that you can reach out to and meet individually, as well as communicate via chats and GitHub.
-
-Always remeber, the goal primary goal is **not** to complete the expected outcomes (although we will be ecstatic if that happens). The primary goal, in line with GSoC, is to give you development experience and help you gain an understanding of open source coding and community.
-
-* Do not worry if you cannot make this times we can work with you 
 
   
