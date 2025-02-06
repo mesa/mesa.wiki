@@ -17,11 +17,9 @@ Based on the dynamics of complex adaptive systems, Mesa assesses the open source
 
 First, if you don't get selected it does not mean your proposal was not awesome and if you want you can absolutely still contribute. We welcome everyone who wants to participate. If Mesa gets selected this will be our second year, from our first year we were incredibly humbled by the number of proposals and the passion of the people who submitted. It truly hurts to say no to so many exceptional people. 
 
-Second, if you are selected, the typical rhythm is a weekly meetings that alternates between a discussion about what you are specifically working on for your project and the Mesa dev meeting (1230 GMT Tuesday)*. For your project you will be assigned a mentor with back ups, that you can reach out to and meet individually, as well as communicate via chats and GitHub.
+Second, if you are selected, the typical rhythm is a weekly meetings that alternates between a discussion about what you are specifically working on for your project and the broader Mesa dev meeting (usually scheduled for 12:30 GMT on Tuesdays. We understand that this time might not work for everyone, so please don’t worry — if you have scheduling conflicts, we are more than happy to work with you to find an alternative that fits your availability. For your project you will be assigned a mentor with backups who will be available for one-on-one meetings, and you can also connect with us via chat and GitHub.
 
 Always remeber, the goal primary goal is **not** to complete the expected outcomes (although we will be ecstatic if that happens). The primary goal, in line with GSoC, is to give you development experience and help you gain an understanding of open source coding and community.
-
-* Do not worry if you cannot make this times we can work with you
 
 Explore the projects below to see where your skills and interests might fit in. Please feel free to reach out via [Mesa's Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) or via email to [tpike3@gmu.edu](mailto:tpike3@gmu.edu) with any questions.
 
