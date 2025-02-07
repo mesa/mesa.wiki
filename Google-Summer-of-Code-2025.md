@@ -2,6 +2,8 @@
 
 _Mentoring, Community, and Open Source Collaboration_
 
+[Project List](#project-list)
+
 **Philosophy**
 
 Based on the dynamics of complex adaptive systems, Mesa assesses the open source community is the most powerful problem solving network in history. By connecting passionate people from across the world to address explore potential solutions through computationally stored knowledge (i.e. code), humanity can solve problems faster and more effectively than ever.  
@@ -22,6 +24,8 @@ Second, if you are selected, the typical rhythm is a weekly meetings that altern
 Always remeber, the goal primary goal is **not** to complete the expected outcomes (although we will be ecstatic if that happens). The primary goal, in line with GSoC, is to give you development experience and help you gain an understanding of open source coding and community.
 
 Explore the projects below to see where your skills and interests might fit in. Please feel free to reach out via [Mesa's Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) or via email to [tpike3@gmu.edu](mailto:tpike3@gmu.edu) with any questions.
+
+## Project List
 
 - [Front End Upgrade](#front-end-upgrade) - Enhance and stabilize Mesa's new Solara-based visualization system to improve robustness, performance, and user experience.
 
