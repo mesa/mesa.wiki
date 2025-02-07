@@ -6,7 +6,7 @@ _Mentoring, Community, and Open Source Collaboration_
 
 **Philosophy**
 
-Based on the dynamics of complex adaptive systems, Mesa assesses the open source community is the most powerful problem solving network in history. By connecting passionate people from across the world to address explore potential solutions through computationally stored knowledge (i.e. code), humanity can solve problems faster and more effectively than ever.  
+Based on the dynamics of complex adaptive systems, Mesa assesses the open source community is the most powerful problem solving network in history. By connecting passionate people from across the world to explore potential solutions through computationally stored knowledge (i.e. code), humanity can solve problems faster and more effectively than ever.  
 
 **Values**
 
