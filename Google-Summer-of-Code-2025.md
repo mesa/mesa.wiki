@@ -14,7 +14,7 @@ Based on the dynamics of complex adaptive systems, Mesa assesses the open source
 - Be polite, we are all volunteers
 - Everyone has something to learn
 - Be curious, not judgmental
-- Every contributor contributions ebbs and flows, its fine, contribute as you can
+- Every contributor's contributions ebbs and flows, its fine, contribute as you can; ping us if we haven't responded to your PR
 
 **What to Expect**
 
