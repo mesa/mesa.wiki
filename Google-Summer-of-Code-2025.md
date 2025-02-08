@@ -2,7 +2,8 @@
 
 _Mentoring, Community, and Open Source Collaboration_
 
-[Project List](#project-list)
+[Top 3 Project List](#project-list)  
+[Additional Projects](#additional-projects)  
 
 **Philosophy**
 
@@ -283,3 +284,176 @@ Testing & Quality Assurance:
 * Try implementing a simple model using both Mesa and Mesa-frames to understand the differences
 
   
+***
+
+## Additional Projects
+
+These are projects Mesa would also like to pursue. Based on discussions among the contributor community, we prioritized the top 3. However, exceptional proposals can result in the community selecting these proposals contingent upon if Mesa is selected for GSoC and the number of projects we are allowed to execute. 
+
+[Behavioral Framework](#behavioral-framework) - Build a comprehensive framework for managing complex agent behaviors, states, and decision-making processes.  
+[Unifying Geospatial Support](#unifying-geospatial-support-in-mesa) - Integrate Mesa-geo's capabilities directly into Mesa as a unified spatial modeling framework.
+
+
+## Behavioral Framework
+
+**Summary**
+
+Create a comprehensive behavior and state management framework for Mesa that allows agents to have continuously changing states, perform time-consuming tasks, and make decisions based on established behavioral theories. This project aims to provide Mesa users with powerful tools for creating sophisticated agents that can realistically model both discrete and continuous behaviors while following established behavioral theories.
+
+**Motivation**
+
+Mesa currently lacks first-class support for modeling complex agent behaviors that involve continuous state changes, time-consuming actions, and sophisticated decision-making. This makes it difficult to implement realistic agent behaviors like continuous resource depletion, parallel activities, or adaptive decision-making. By providing a unified framework, we can make it easier for modelers to create more sophisticated and realistic agent behaviors.
+
+**Historical Context**
+
+Mesa has evolved from simple discrete-time steps to support more flexible timing through the DiscreteEventScheduler. Recent discussions ([\#2529](https://github.com/projectmesa/mesa/discussions/2529), [\#2526](https://github.com/projectmesa/mesa/discussions/2526), [\#2538](https://github.com/projectmesa/mesa/discussions/2538)) and work ([PR \#2547](https://github.com/projectmesa/mesa/pull/2547)) have laid the groundwork for more sophisticated agent modeling capabilities. This project would unify and expand these efforts into a cohesive framework.
+
+**Overall Goal**
+
+Create a unified behavioral framework that integrates continuous states, task management, and behavioral decision-making, allowing modelers to create sophisticated agents that can realistically simulate complex real-world behaviors.
+
+**Expected Outcomes**
+
+Core Features:
+
+* State management system for both discrete and continuous states  
+* Task system for handling time-consuming activities  
+* Behavioral framework supporting multiple decision-making approaches  
+* Integration between states, tasks and behaviors
+
+Enhancement & Improvements:
+
+* Priority and scheduling system for tasks  
+* Support for interrupting and resuming tasks  
+* State history tracking and analysis tools  
+* Event system for state changes and task completion
+
+Documentation:
+
+* Comprehensive API documentation  
+* Set of tutorials demonstrating common use cases  
+* Example models showcasing framework capabilities  
+* Integration guide with existing Mesa features
+
+Testing & Quality Assurance:
+
+* Unit tests for all components  
+* Integration tests for framework interactions  
+* Performance benchmarks  
+* Example model tests
+
+**Skills Required**  
+Required:
+
+* Strong Python programming experience  
+* Good understanding of OOP and design patterns  
+* Familiarity with agent-based modeling concepts  
+* Experience with automated testing
+
+Preferred:
+
+* Knowledge of behavioral modeling theories  
+* Experience with discrete event simulation  
+* Familiarity with state machines  
+* Background in social science or ecology
+
+Difficulty: Hard
+
+Project Size: 350 hours
+
+**Mentors**
+
+* Primary: Jackie  
+* Backup: Ewout 
+
+**Getting Started**  
+Key Documentation:
+
+* Review discussions [\#2529](https://github.com/projectmesa/mesa/discussions/2529), [\#2526](https://github.com/projectmesa/mesa/discussions/2526), [\#2538](https://github.com/projectmesa/mesa/discussions/2538)  
+* Study implementation in [PR \#2547](https://github.com/projectmesa/mesa/pull/2547)  
+* Examine Mesa's time management and event scheduling systems
+
+Initial Tasks:
+
+* Review and understand the state management PR  
+* Set up a test environment with Mesa's development version  
+* Try implementing a simple model using continuous states  
+* Join discussions on behavioral framework design  
+* Read up on relevant literature
+
+## Unifying Geospatial Support in Mesa
+
+**Summary**
+
+Integrate Mesa-geo's geospatial capabilities directly into Mesa as a `mesa.geo` module, leveraging Mesa's new cell and continuous spaces architecture while preserving GIS functionality. This will simplify dependency management, ensure API consistency, and make spatial modeling more accessible.
+
+**Motivation**
+
+Mesa and Mesa-geo have evolved separately, leading to duplicate implementations and compatibility challenges. As Mesa adopts new space abstractions like the [experimental cell space](https://github.com/projectmesa/mesa/tree/main/mesa/experimental/cell_space) and [reimplements continuous space](https://github.com/projectmesa/mesa/pull/2584), there's an opportunity to unify spatial modeling in Mesa. This would simplify maintenance, ensure consistent APIs, and make GIS features a first-class citizen in Mesa.
+
+**Historical Context**
+
+Mesa's spatial modeling has evolved significantly. The [current grid system](https://mesa.readthedocs.io/en/stable/apis/space.html) is being replaced by the [experimental cell space system](https://github.com/projectmesa/mesa/tree/main/mesa/experimental/cell_space), which provides more flexibility and better performance.
+
+Mesa-geo was originally developed as a separate package to add GIS capabilities to Mesa. Recent discussions about [moving to a monorepo](https://github.com/projectmesa/mesa/discussions/2330) and the development of Mesa's new [conceptual model of Space](https://github.com/projectmesa/mesa/discussions/2585) suggest the time is right for integration.
+
+**Overall Goal**
+
+Create a unified spatial modeling framework in Mesa that handles both regular and geospatial spaces through a consistent API, while maintaining full GIS functionality.
+
+**Expected Outcomes**
+
+Core Features:
+
+* Integrate Mesa-geo's core functionality (`GeoSpace`, `GeoAgent`) into Mesa as `mesa.geo` module  
+* Adapt Mesa-geo to use Mesa's new cell space system as its foundation  
+* Integration of GIS coordinate systems and transformations into Mesa's space framework  
+* Unified property layer system that works across all space types (addressing [\#2431](https://github.com/projectmesa/mesa/issues/2431))  
+* Migration path for existing Mesa-geo users
+
+Enhancement & Improvements:
+
+* Refactor `RasterLayer` to use Mesa's `PropertyLayer` ([mesa-geo\#201](https://github.com/projectmesa/mesa-geo/issues/201))  
+* Extend Mesa's continuous space to handle geographic coordinates  
+* Support for GIS file formats (GeoJSON, shapefiles) in Mesa's core I/O  
+* Improved integration with visualization system
+
+Documentation:
+
+* Updated space concepts documentation  
+* Migration guide for Mesa-geo users  
+* New tutorials demonstrating integrated GIS features  
+* API reference for geospatial functionality
+
+Testing & Quality Assurance:
+
+* Test suite covering GIS-specific functionality  
+* Benchmark suite for spatial operations  
+* Example models demonstrating migration  
+* CI/CD integration for GIS dependencies
+
+**Skills Required**
+
+* Required:  
+  * Python programming  
+  * Understanding of GIS concepts  
+  * Experience with Mesa and/or Mesa-geo  
+  * Familiarity with spatial data libraries (Shapely, GeoPandas)  
+* Preferred:  
+  * Experience with coordinate reference systems  
+  * Understanding of Mesa's architecture  
+* Knowledge areas: Medium/Hard difficulty
+
+**Project Size:** 350 hours:
+
+**Mentors**
+
+* Primary: Jackie  
+* Backup: Boyu
+
+**Getting Started**
+
+* Review [Mesa's space conceptual model](https://github.com/projectmesa/mesa/discussions/2585)  
+* Study the [new continuous space implementation](https://github.com/projectmesa/mesa/pull/2584)  
+* Examine Mesa-geo's [COVID-19 example model](https://mesa-geo.readthedocs.io/en/latest/tutorials/intro_tutorial.html)  
+* Join discussions about [property layers](https://github.com/projectmesa/mesa/issues/2431)
