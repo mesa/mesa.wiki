@@ -291,7 +291,8 @@ Testing & Quality Assurance:
 These are projects Mesa would also like to pursue. Based on discussions among the contributor community, we prioritized the top 3. However, exceptional proposals can result in the community selecting these proposals contingent upon if Mesa is selected for GSoC and the number of projects we are allowed to execute. 
 
 [Behavioral Framework](#behavioral-framework) - Build a comprehensive framework for managing complex agent behaviors, states, and decision-making processes.  
-[Unifying Geospatial Support](#unifying-geospatial-support-in-mesa) - Integrate Mesa-geo's capabilities directly into Mesa as a unified spatial modeling framework.
+[Unifying Geospatial Support](#unifying-geospatial-support-in-mesa) - Integrate Mesa-geo's capabilities directly into Mesa as a unified spatial modeling framework.  
+[Mesa Blocks](#mesa-blocks) - Build an extension to Mesa that provide a low code/ no code capability so users can rapidly build custom models. 
 
 
 ## Behavioral Framework
@@ -457,3 +458,59 @@ Testing & Quality Assurance:
 * Study the [new continuous space implementation](https://github.com/projectmesa/mesa/pull/2584)  
 * Examine Mesa-geo's [COVID-19 example model](https://mesa-geo.readthedocs.io/en/latest/tutorials/intro_tutorial.html)  
 * Join discussions about [property layers](https://github.com/projectmesa/mesa/issues/2431)
+
+## Mesa Blocks
+
+**Summary**
+
+Build a low code/no code extension so users can rapidly assemble and run custom agent based models
+
+**Motivation**
+
+Agent Based Models have always been challenge by the reality of complex systems - every detail does matter. This does not however, mean that building blocks from models cannot be reused. Have easily reusable building blocks that can be connected together with other core model parts or even opened up and customized can help users more rapidly assemble and customize valid models, while also helping people get better models faster to aid in their decision making.  
+
+**Historical Context**
+
+Developing ways to rapidly build models has always been a hard challenge for ABMs and reusable building blocks represents an proven way to help mitigate this challenge. [Mesa tried to build the ecosystem first](https://journals-sagepub-com.mutex.gmu.edu/share/W3U6RZ3GKQNTPYFT522X?target=10.1177/00375497221077425) but could not maintain it and there are other efforts to find solutions, notably [Reusable Building Blocks for ABMS](https://www.rbb4abm.com/)  
+
+**Overall Goal**
+
+To have a prototype of low code/ show code approach that allows users to rapidly build and explore models. 
+
+**Expected Outcomes**
+
+Core Features:
+
+* Users can drag and drop blocks to rapidly assemble models
+* Easily build new blocks and share with the Mesa community
+* Allow users to go into and customize blocks
+
+
+
+**Skills Required**
+
+* Required:  
+  * Python programming  
+  * Experience with Mesa and/or Mesa-geo    
+* Preferred:  
+  * Knowledge of No code/low code tools 
+  * Understanding of Mesa's architecture  
+* Knowledge areas: Hard difficulty
+
+**Project Size:** 350 hours:
+
+**Mentors**
+
+* Primary: Tom 
+* Backup: Jackie
+
+**Getting Started**
+
+Some possible starting libraries. The below was created with the help of ChatGPT but there may be some better options. 
+
+| Library          | Strength                          | Integration with Mesa               |
+|-----------------|----------------------------------|-------------------------------------|
+| **NodeGraphQt**  | Full Python drag & drop system  |  Possible best for custom Mesa UI         |
+| **NoFlo**       | Flow-based programming          | Needs custom Python adaptation  |
+| **Node-RED**    | Web-based flow editor           | Requires Node.js but works with Python |
+| **Unreal Blueprints** | No-code game simulation | Best for Wargame AI/Mesa in Unreal |
