@@ -2,8 +2,8 @@
 
 _Mentoring, Community, and Open Source Collaboration_
 
-[Top 3 Project List](#project-list)  
-[Additional Projects](#additional-projects)  
+[Top 3 Ideas](#ideas-list)  
+[Additional Ideas](#additional-ideas)  
 
 **Philosophy**
 
@@ -26,7 +26,7 @@ Always remember, the goal primary goal is **not** to complete the expected outco
 
 Explore the projects below to see where your skills and interests might fit in. Please feel free to reach out via [Mesa's Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) or via email to [tpike3@gmu.edu](mailto:tpike3@gmu.edu) with any questions.
 
-## Project List
+## Ideas List
 
 - [Front End Upgrade](#front-end-upgrade) - Enhance and stabilize Mesa's new Solara-based visualization system to improve robustness, performance, and user experience.
 
@@ -286,7 +286,7 @@ Testing & Quality Assurance:
   
 ***
 
-## Additional Projects
+## Additional Ideas
 
 These are projects Mesa would also like to pursue. Based on discussions among the contributor community, we prioritized the top 3. However, exceptional proposals can result in the community selecting these proposals contingent upon if Mesa is selected for GSoC and the number of projects we are allowed to execute. 
 
