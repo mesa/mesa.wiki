@@ -3,7 +3,7 @@ For this event: https://us.pycon.org/2025/events/dev-sprints/
 Contact: @jackiekazil 👋
 
 #### Some things to look at
-* [Sprint labeled Issues](https://github.com/projectmesa/mesa/issues?q=is%3Aissue%20state%3Aopen%20label%3ASprints!)
+* [Sprint labeled Issues](https://github.com/projectmesa/mesa/issues?q=is%3Aissue%20state%3Aopen%20label%3ASprints!) | GIS flavored sprint related issues](https://github.com/projectmesa/mesa-geo/issues?q=is%3Aissue%20state%3Aopen%20label%3Asprint)
 * [General Element Chat](https://app.element.io/#/room/#project-mesa:matrix.org) | [Mesa Geo Element Chat](https://matrix.to/#/#mesa-geo:matrix.org)
 * [2025 JOSS Paper](https://joss.theoj.org/papers/10.21105/joss.07668) - Good overview of Mesa
 
