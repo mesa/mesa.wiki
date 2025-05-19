@@ -1,6 +1,6 @@
 For this event: https://us.pycon.org/2025/events/dev-sprints/
 
-Lead: 
+Contact: @jackiekazil 👋
 
 Some things to look at:
 * [Sprint labeled Issues](https://github.com/projectmesa/mesa/issues?q=is%3Aissue%20state%3Aopen%20label%3ASprints!)
