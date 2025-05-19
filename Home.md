@@ -10,3 +10,4 @@ Mesa is an alternative to NetLogo, RePast, agents.jl, and MASON to develop Agent
 
 ## Special events pages
 * [GSoC 2025](https://github.com/projectmesa/mesa/wiki/Google-Summer-of-Code-2025)
+* [PyCon 2025](https://github.com/projectmesa/mesa/wiki/Google-Summer-of-Code-2025)
