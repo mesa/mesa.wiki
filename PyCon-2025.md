@@ -14,7 +14,7 @@ Contact: @jackiekazil 👋
 
 #### Examples
 * [Core Examples](https://github.com/projectmesa/mesa/tree/main/mesa/examples) are examples that are always maintained. They contain the latest features and are tested with each PR. 
-* [Mesa Examples](https://github.com/projectmesa/mesa-examples)
+* [Mesa Examples](https://github.com/projectmesa/mesa-examples) are NOT always maintained with the latest and greatest, but they are pinned to when they were last working. There is usually always one in here that needs to be updated. 
 
 #### How is Mesa used
 Sometimes people who use Mesa will cite it. Not all citations are papers where Mesa has been used. The 2025 paper is the latest, but hasn't been around long enough for anyone to cite it. The other papers provide insights into how Mesa has been use. 
