@@ -1,5 +1,3 @@
-# Mesa Dev Meeting - 11/11/2026 - 12:00 EDT / 16:00 CET / 22:30 IST Notes
-
 Agenda:
 
 - Revisit - last meeting
