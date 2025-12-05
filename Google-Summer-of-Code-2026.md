@@ -51,7 +51,7 @@ Your proposal is your chance to show us how you think and what you're capable of
 - **Fits Mesa's mission:** Our goal is making agent-based modeling accessible to researchers worldwide. Your project should clearly serve that mission, with a well-defined target audience and use cases.
 
 ## Project Ideas for 2026
-*Coming soon!* We're currently finalizing project ideas for 2026. Check back here as we get closer to the application period.
+*Coming soon!* We're currently [discussing project ideas for 2026](https://github.com/projectmesa/mesa/discussions/2927). Participate or check back here as we get closer to the application period.
 
 In the meantime, there's plenty you can do to prepare:
 
