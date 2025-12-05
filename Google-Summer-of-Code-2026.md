@@ -1,4 +1,3 @@
-# Google Summer of Code 2026
 ## Build the Future of Agent-Based Modeling
 Mesa is an open-source Python library for agent-based modeling (ABM), used by researchers and developers worldwide to simulate complex systems, from epidemics to economies to ecosystems. Agent-based models allow us to understand how individual behaviors lead to emergent system-level patterns, making them invaluable tools for research in social sciences, biology, economics, and beyond.
 
