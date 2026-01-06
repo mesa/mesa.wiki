@@ -14,6 +14,7 @@ Mesa is an alternative to NetLogo, RePast, agents.jl, and MASON to develop Agent
 
 ## Dev Meeting Notes
 
+* [Mesa Dev Meeting ‐ 12 23 2025](https://github.com/mesa/mesa/wiki/Mesa-Dev-Meeting-%E2%80%90-12-23-2025)
 * [Mesa Dev Meeting ‐ 12 10 2025](https://github.com/mesa/mesa/wiki/Mesa-Dev-Meeting-%E2%80%90-12-9-2025)
 * [Mesa Dev Meeting ‐ 11 25 2025](https://github.com/mesa/mesa/wiki/Mesa-Dev-Meeting-%E2%80%90-11-25-2025)
 * [Mesa Dev Meeting ‐ 11 11 2025](https://github.com/mesa/mesa/wiki/Mesa-Dev-Meeting-%E2%80%90-11-11-2026-%E2%80%90-12:00-EDT---16:00-CET---22:30-IST-Notes)
