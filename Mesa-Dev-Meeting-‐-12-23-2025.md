@@ -1,4 +1,3 @@
-# Mesa Dev Meeting — Dec 23, 2025
 
 Time: 12:00 EDT / 16:00 CET / 22:30 IST
 
