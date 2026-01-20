@@ -6,3 +6,4 @@ Update from 01/06/2026 Mesa sync
 - **LLM assistant** to generate valid working Mesa models or chunks/behaviors
 
 Discussions: [Discussion #2927](https://github.com/mesa/mesa/discussions/2927) | [Matrix chat](https://matrix.to/#/#GSoC:matrix.org)
+More info: [Google Summer of Code 2026 Overview](https://github.com/mesa/mesa/wiki/Google-Summer-of-Code-2026)
