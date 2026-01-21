@@ -1,8 +1,8 @@
 Tentative projects & Leads
 
 * Behavioral framework (Medium/Large) (@EwoutH/@quaquel)
-* Geo Mesa Update (Medium/Large) (@wang-boyu/@jackiekazil)
-* Mesa LLMs iteration to push to production (Medium) (@colinfrisch/@jackiekazil)
+* Mesa-Geo Update (Medium/Large) (@wang-boyu/@jackiekazil)
+* Mesa-LLM iteration to push to production (Medium) (@colinfrisch/@jackiekazil)
 * Meta Agents (Medium) (@tpike3/@EwoutH)
 * Mesa Examples - GSoC contributor (Small/Medium) (Jackie/@EwoutH)
 
