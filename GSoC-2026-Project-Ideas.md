@@ -40,7 +40,7 @@ Based on what you find, you might propose targeted improvements: documentation, 
 * Comparisons with other ABM platforms
 * Optionally, PRs introducing broadly useful building blocks for behavioral modeling
 
-### Skills required
+### Useful skills
 Contributors should have solid Python programming experience and familiarity with object-oriented design patterns. Prior experience with agent-based modeling concepts is valuable, whether through Mesa or other platforms. Interest in behavioral theories from psychology, economics, or artificial intelligence will help in selecting and implementing meaningful examples. Experience with technical writing will support the documentation aspects of the project. Familiarity with other ABM platforms (NetLogo, GAMA, Agents.jl) is helpful for comparison work but not required.
 
 ### Getting Started
@@ -104,8 +104,8 @@ Depending on the approach, outcomes might include:
 
 The specific deliverables should match the problems you choose to tackle.
 
-### Skills Required
-Python packaging and dependency management. Familiarity with CI/CD systems (GitHub Actions). Experience with Mesa or willingness to learn quickly. Technical writing for documentation and guidelines. Bonus: experience contributing to open source communities or maintaining example repositories.
+### Useful skills
+Python packaging and dependency management. Familiarity with CI/CD systems (GitHub Actions). Experience with Mesa or willingness to learn quickly. Technical writing for documentation and guidelines.
 
 ### Getting Started
 Browse [mesa-examples](https://github.com/projectmesa/mesa-examples) and try running several examples: note what works, what breaks, and what's confusing. Read the original discussion in [#2330](https://github.com/projectmesa/mesa/discussions/2330) and the core examples integration ([#2349](https://github.com/projectmesa/mesa/pull/2349), [#2358](https://github.com/projectmesa/mesa/pull/2358)) to understand the history. Look at open PRs and issues in mesa-examples to see what contributors want and where things are stuck. Compare with example galleries in other projects. Then pick an angle that interests you and sketch a concrete plan.
