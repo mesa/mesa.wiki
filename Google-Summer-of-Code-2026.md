@@ -140,7 +140,9 @@ More importantly: you're absolutely welcome to keep contributing regardless of G
 
 We're happy to answer questions and help you get started. Don't be shy—reaching out early is much better than waiting until the last minute.
 
-- 💬 **[Mesa Matrix Chat](https://matrix.to/#/#project-mesa:matrix.org)** — Best for quick questions, introductions, and community discussion. This is where most day-to-day conversation happens.
+- 💬 **Mesa Matrix Chat** — Best for quick questions, introductions, and community discussion. This is where most day-to-day conversation happens.
+  - [General room](https://matrix.to/#/#project-mesa:matrix.org)
+  - [GSoC room](https://matrix.to/#/#GSoC:matrix.org)
 - 🐙 **[GitHub Discussions](https://github.com/projectmesa/mesa/discussions)** — For longer-form technical discussions, feature ideas, or questions that benefit from permanent, searchable answers.
 
 
