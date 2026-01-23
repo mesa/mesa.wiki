@@ -51,7 +51,9 @@ Your proposal is your chance to show us how you think and what you're capable of
 - **Fits Mesa's mission:** Our goal is making agent-based modeling accessible to researchers worldwide. Your project should clearly serve that mission, with a well-defined target audience and use cases.
 
 ## Project Ideas for 2026
-*Coming soon!* We're currently [discussing project ideas for 2026](https://github.com/mesa/mesa/wiki/Google-Summer-of-Code-2026-%E2%80%90-Project-Ideas). Participate or check back here as we get closer to the application period.
+We're currently [discussing project ideas for 2026](https://github.com/mesa/mesa/wiki/Google-Summer-of-Code-2026-%E2%80%90-Project-Ideas). Participate or check back here as we get closer to the application period.
+
+_**Update:** A list of project ideas with Mesa mentors committed to it, is prepared here: https://github.com/mesa/mesa/wiki/GSoC-2026-Project-Ideas_
 
 In the meantime, there's plenty you can do to prepare:
 
