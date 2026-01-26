@@ -3,7 +3,7 @@ _Work in progress_
 Tentative projects & Leads
 
 * [Behavioral framework](#behavioral-framework) (Medium/Large) (@EwoutH/@quaquel)
-* [Mesa-Geo Update](#mesa-geo-update) (Medium/Large) (@wang-boyu/@jackiekazil)
+* [Mesa-Geo Update](#modernizing-mesageo-propertylayer-refactor-aggregationapi-and-visualizationoverhaul) (Medium/Large) (@wang-boyu/@jackiekazil)
 * [Mesa-LLM iteration to push to production](#Mesa-LLMs-iteration-to-push-to-production) (Medium) (@colinfrisch/@jackiekazil)
 * [Meta Agents](#meta-agents) (Medium) (@tpike3/@EwoutH)
 * [Mesa Examples Revival](#reviving-mesa-examples) (Small/Medium) (Jackie/@EwoutH)
