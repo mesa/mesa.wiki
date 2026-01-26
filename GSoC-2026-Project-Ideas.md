@@ -2,11 +2,11 @@ _Work in progress_
 
 Tentative projects & Leads
 
-* Behavioral framework (Medium/Large) (@EwoutH/@quaquel)
-* Mesa-Geo Update (Medium/Large) (@wang-boyu/@jackiekazil)
-* Mesa-LLM iteration to push to production (Medium) (@colinfrisch/@jackiekazil)
-* Meta Agents (Medium) (@tpike3/@EwoutH)
-* Mesa Examples - GSoC contributor (Small/Medium) (Jackie/@EwoutH)
+* [Behavioral framework](#behavioral-framework) (Medium/Large) (@EwoutH/@quaquel)
+* [Mesa-Geo Update](#geo-mesa-update) (Medium/Large) (@wang-boyu/@jackiekazil)
+* [Mesa-LLM iteration to push to production](#Mesa-LLMs-iteration-to-push-to-production) (Medium) (@colinfrisch/@jackiekazil)
+* [Meta Agents](#meta-agents) (Medium) (@tpike3/@EwoutH)
+* [Mesa Examples Revival](#reviving-mesa-examples) (Small/Medium) (Jackie/@EwoutH)
 
 More info:
 - [Mesa's Google Summer of Code 2026 guide](https://github.com/mesa/mesa/wiki/Google-Summer-of-Code-2026)
