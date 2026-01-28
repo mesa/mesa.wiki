@@ -2,7 +2,7 @@ _Work in progress_
 
 Tentative projects & Leads
 
-* [Behavioral framework](#behavioral-framework) *Size*: Medium/Large *Mentors*: @EwoutH/@quaquel
+* [Behavioral framework](#behavioral-framework) Size: Medium/Large Mentors: @EwoutH/@quaquel
 * [Mesa-Geo Update](#modernizing-mesageo-propertylayer-refactor-aggregationapi-and-visualizationoverhaul) *Size*: Medium/Large *Mentors*: @wang-boyu/@jackiekazil
 * [Mesa-LLM iteration to push to production](#Mesa-LLMs-iteration-to-push-to-production) *Size*: Medium *Mentors*: @colinfrisch/@jackiekazil
 * [Meta Agents](#meta-agents) *Size*: Medium *Mentors*: @tpike3/@EwoutH)
