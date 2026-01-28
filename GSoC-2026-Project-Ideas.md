@@ -2,11 +2,11 @@ _Work in progress_
 
 Tentative projects & Leads
 
-* [Behavioral framework](#behavioral-framework) (Medium/Large) (@EwoutH/@quaquel)
-* [Mesa-Geo Update](#modernizing-mesageo-propertylayer-refactor-aggregationapi-and-visualizationoverhaul) (Medium/Large) (@wang-boyu/@jackiekazil)
-* [Mesa-LLM iteration to push to production](#Mesa-LLMs-iteration-to-push-to-production) (Medium) (@colinfrisch/@jackiekazil)
-* [Meta Agents](#meta-agents) (Medium) (@tpike3/@EwoutH)
-* [Mesa Examples Revival](#reviving-mesa-examples) (Small/Medium) (Jackie/@EwoutH)
+* [Behavioral framework](#behavioral-framework) *Size*: Medium/Large *Mentors*: @EwoutH/@quaquel
+* [Mesa-Geo Update](#modernizing-mesageo-propertylayer-refactor-aggregationapi-and-visualizationoverhaul) *Size*: Medium/Large *Mentors*: @wang-boyu/@jackiekazil
+* [Mesa-LLM iteration to push to production](#Mesa-LLMs-iteration-to-push-to-production) *Size*: Medium *Mentors*: @colinfrisch/@jackiekazil
+* [Meta Agents](#meta-agents) *Size*: Medium *Mentors*: @tpike3/@EwoutH)
+* [Mesa Examples Revival](#reviving-mesa-examples) *Size*: Small/Medium *Mentors*: Jackie/@EwoutH)
 
 More info:
 - [Mesa's Google Summer of Code 2026 guide](https://github.com/mesa/mesa/wiki/Google-Summer-of-Code-2026)
@@ -146,9 +146,35 @@ Medium/Large
 * Leads: (@colinfrisch/@jackiekazil)
 
 ## Meta Agents 
+### Summary
+Complex systems often have multiple levels of components. An organization is not one entity, but is made of departments, sub-departments,
+and people. A person is not a single entity, but it is made of microbiomes, organs, and cells. A city is not a single entity, but it is made of districts, neighborhoods, buildings, and people. A forest comprises an ecosystem of trees, plants, animals, and micro-organisms. This reality is the motivation for meta-agents. It allows users to represent these multiple levels, where each level can have agents with `constituting_agents`. 
 
-* Size: (Medium) 
-* Leads: (@tpike3/@EwoutH)
+### Motivation 
+Enhancing meta-agents into a optimally working module that allows users to create complex adaptive networks can fundamentally aid complexity research. It can allow for more elegant models where agents are in a active and dormant networks and who's behavior is changing based on stimulus allowing for greater opportunity for emergent behavior. In addition, as best Mesa can tell meta-agents is a unique functionality to Mesa, we also want to capitalize on this uniqueness and further build this capability.
+
+### Historical Context 
+Currently, `meta-agents` is a rapidly thrown together prototype. It needs to be enhanced to optimally integrate with Mesa and it needs to allow for greater functionality and optimization.  
+
+### Overall Goals
+Develop meta-agents to: 
+- robust, sustainable, and modular base architecture 
+- Determine optimizations meta agent employment and for registry management
+
+### **Getting Started**
+- See the examples [Alliance Formation](https://mesa.readthedocs.io/latest/examples/advanced/alliance_formation.html) and [Warehouse](https://github.com/mesa/mesa-examples/tree/main/examples/warehouse)
+- Be familiar with the [base code ](https://github.com/mesa/mesa/tree/main/mesa/experimental/meta_agents)
+- Build you own meta-agent model
+
+
+### Project Size
+
+* Medium
+
+### Mentors
+
+- **Primary:** Tom (@tpike3)
+- **Backups:** Ewout (@EwoutH)
 
 ## Reviving Mesa-examples
 ### Summary
