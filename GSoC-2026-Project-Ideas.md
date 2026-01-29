@@ -89,7 +89,9 @@ Deliver a Mesa‑Geo release that is intuitive and aligned with Mesa's modern sp
 
 - **Coordinate Semantics:** Add Cell properties such as `cell.xy`, `cell.grid_pos` and `cell.rowcol`, emit deprecation warnings for `cell.pos` and `cell.indices`, and document the migration path.
 
-- **Visualisation Overhaul:** Update Mesa-Geo visualization to work reliably with Mesa's SolaraViz environment and current rendering expectations. Applicants are encouraged to propose a good GeoSpace visualization architecture and API.
+- **Visualisation Overhaul:** Update Mesa-Geo visualization to work reliably with Mesa's SolaraViz environment and current rendering expectations. Applicants are encouraged to propose a good GeoSpace visualization architecture and API. The proposal should ideally specify (1) the public API exposed to users, (2) how it plugs into `SolaraViz`, and (3) how raster + vector layers and agents are rendered.
+
+   Note: The solution does not have to mirror Mesa's `SpaceRenderer` API; it only needs to integrate cleanly with SolaraViz's rendering system.
 
 #### Enhancements & Stretch Goals
 
