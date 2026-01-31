@@ -189,8 +189,8 @@ Testing & Quality Assurance: Improve current comprehensive test suite covering a
 **Size:** 175 / 350 hours
 
 ### Mentors
-* **Primary:** @jackiekazil (Project Mesa Maintainers)
-* **Backup:** @colinfrisch
+* **Primary:** Jackie (@jackiekazil)
+* **Backup:** Colin (@colinfrisch)
 
 ### Getting Started
 1. Get familiar with the Mesa framework: [Mesa Documentation](https://mesa.readthedocs.io/)
