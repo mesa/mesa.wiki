@@ -1,5 +1,3 @@
-_Work in progress_
-
 Tentative projects & Leads
 
 * [Behavioral framework](#behavioral-framework) Size: Medium/Large Mentors: @EwoutH/@quaquel
