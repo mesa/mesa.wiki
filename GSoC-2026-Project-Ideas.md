@@ -144,20 +144,20 @@ Medium/Large
 
 ## Mesa LLMs iteration to push to production 
 
-## Summary
+### Summary
 Mesa-LLM integrates Large Language Models (LLMs) into the Mesa framework, allowing for agents with complex cognitive architectures and communication capabilities. This project aims to stabilize the library as well as enhance its features, documentation, and *ease of use* to make it a reliable tool for researchers and developers.
 
-## Motivation
+### Motivation
 Generative Agents represent a paradigm shift in ABM. However, implementing them currently requires significant  coding to handle API connections, prompt history, and parsing text outputs into simulation actions. Mesa-LLM needs to bridge the gap between LLM text generation and the deterministic logic required to obtain reliable results in an ABM simulation.
 
-## Historical Context
+### Historical Context
 Mesa-LLM was created as a 2025 GSoC project to address the growing demand for "smart" agents within Mesa. Initial ideas were initiated in [Discussion #2773](https://github.com/mesa/mesa/discussions/2773) and [Discussion #2775](https://github.com/mesa/mesa/discussions/2775) after GSoC selection process. The project has since seen contributions from various developers, but it remains in an experimental state with open issues and areas for improvement.
 
 
-## Overall Goal
+### Overall Goal
 Create a stable, well-tested, and fully-featured version of Mesa-LLM that seamlessly integrates with Mesa (including preparing to the breaking changes from the future update to mesa 4.0.0) while maintaining its versatility. This includes expanding documentation, improving test coverage, and simplifying processes that can still be hard for the user to understand (with reasoning, memory and other simple functionalities).
 
-Core Features:
+**Core Features:**
 
 1. Address outstanding issues in the mesa-llm repo
 2. Improve LLM tool modularization and extensibility
@@ -165,7 +165,7 @@ Core Features:
 4. Improve continuous integration and testing infrastructure
 5. Optimize ollama and local inference support
 
-Documentation:
+**Documentation:**
 
 1. Expand tutorials with advanced usage examples
 2. Create migration guides from Mesa to Mesa-llm
@@ -175,7 +175,7 @@ Documentation:
 
 Testing & Quality Assurance: Improve current comprehensive test suite covering all features and add new tests and edge cases
 
-## Skills Required
+### Skills Required
 **Required:**
 * Strong Python programming skills.
 * Deep understanding of LLM APIs (OpenAI, Anthropic, Gemini, etc.) and local model usage (Ollama, huggingface).
@@ -188,11 +188,11 @@ Testing & Quality Assurance: Improve current comprehensive test suite covering a
 **Level:** Medium/Hard
 **Size:** 175 / 350 hours
 
-## Mentors
+### Mentors
 * **Primary:** @jackiekazil (Project Mesa Maintainers)
 * **Backup:** @colinfrisch
 
-## Getting Started
+### Getting Started
 1. Get familiar with the Mesa framework: [Mesa Documentation](https://mesa.readthedocs.io/)
 2. Explore the Mesa-LLM repository: [mesa-llm GitHub](https://github.com/mesa/mesa-llm)
 3. Analyze current issues regarding API latency and memory handling.
