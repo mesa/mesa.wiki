@@ -1,4 +1,4 @@
-Tentative projects & Leads
+Tentative Projects & Mentors
 
 * [Behavioral framework](#behavioral-framework) Size: Medium/Large Mentors: @EwoutH/@quaquel
 * [Mesa-Geo Update](#modernizing-mesageo-propertylayer-refactor-aggregationapi-and-visualizationoverhaul) Size: Medium/Large Mentors: @wang-boyu/@jackiekazil
