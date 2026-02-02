@@ -51,12 +51,12 @@ Your proposal is your chance to show us how you think and what you're capable of
 - **Fits Mesa's mission:** Our goal is making agent-based modeling accessible to researchers worldwide. Your project should clearly serve that mission, with a well-defined target audience and use cases.
 
 ## Project Ideas for 2026
-We're currently [discussing project ideas for 2026](https://github.com/mesa/mesa/wiki/Google-Summer-of-Code-2026-%E2%80%90-Project-Ideas). Participate or check back here as we get closer to the application period.
 
-_**Update:** A list of project ideas with Mesa mentors committed to it, is prepared here: https://github.com/mesa/mesa/wiki/GSoC-2026-Project-Ideas_
+⇨ **[GSoC 2026 Project Ideas](https://github.com/mesa/mesa/wiki/GSoC-2026-Project-Ideas)** ⇦
 
-In the meantime, there's plenty you can do to prepare:
+Other resources which maybe helpful: 
 
+- **Review [discussions for 2026 project ideas](https://github.com/mesa/mesa/wiki/GSoC-2026-Project-Ideas)**.
 - **Review [2025's project ideas](https://github.com/projectmesa/mesa/wiki/xiv-%E2%80%90-Google-Summer-of-Code-2025)** to understand the scope and format we're looking for. This gives you a sense of what's realistic for a GSoC project.
 - **Explore [major Mesa discussions](https://github.com/projectmesa/mesa/discussions/categories/future-of-mesa)** to see what the community has been thinking about. Many great project ideas emerge from these conversations.
 - **Build models and identify gaps:** As you work with Mesa, you'll naturally discover things that are harder than they should be, features that are missing, or workflows that could be improved. Your own ideas are welcome, and proposals based on genuine experience often stand out.
