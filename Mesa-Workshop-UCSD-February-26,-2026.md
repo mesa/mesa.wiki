@@ -80,4 +80,4 @@ ruff check .
 
 ---
 
-We are looking forward to seeing you on the 26 of February.
+**We are looking forward to seeing you on the 26th of February.**
