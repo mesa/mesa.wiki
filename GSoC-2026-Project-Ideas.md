@@ -54,7 +54,7 @@ Read the linked discussions ([#2529](https://github.com/projectmesa/mesa/discuss
 
 ### Summary
 
-Mesa‑Geo is Mesa's geospatial extension, providing CRS‑aware agents, raster and vector layers and geometry queries. Its current design predates Mesa's modern discrete‑space architecture and stores raster values as per‑cell Python attributes. This project will refactor Mesa‑Geo to follow Mesa's new `PropertyLayer` abstraction for raster data, expose a fluent API for aggregation and random sampling, clarify cell coordinate semantics, and upgrade the visualisation pipeline to Mesa ≥ 3.3. The goal is a faster, more intuitive framework that aligns with Mesa's evolving space model and prepares Mesa‑Geo for future integration.
+Mesa‑Geo is Mesa's geospatial extension, providing CRS‑aware agents, raster and vector layers and geometry queries. Its current design predates Mesa's modern discrete‑space architecture and stores raster values as per‑cell Python attributes. This project will refactor Mesa‑Geo to follow Mesa's new `PropertyLayer` abstraction for raster data, expose a fluent API for aggregation and random sampling, and upgrade the visualisation pipeline to Mesa ≥ 3.3. The goal is a faster, more intuitive framework that aligns with Mesa's evolving space model and prepares Mesa‑Geo for future integration.
 
 ### Motivation
 
@@ -71,7 +71,6 @@ Deliver a Mesa‑Geo release that is intuitive and aligned with Mesa's modern sp
 - Replace per‑cell Python attributes with `PropertyLayer` arrays for raster storage, keeping CRS and affine metadata intact.
 - Provide convenient APIs for loading and saving raster bands, and for sampling random coordinates within cells.
 - Introduce a fluent aggregation API for per‑cell operations, filtering, mapping and neighbourhood statistics on raster data.
-- Clarify coordinate semantics by introducing explicit properties such as `cell.xy`, `cell.grid_pos` and `cell.rowcol`, and emitting deprecation warnings for legacy names.
 - Migrate GeoSpace and raster rendering to Mesa's `SpaceRenderer`/Solara backend to ensure compatibility with Mesa 3.3 and later.
 - Explore, as time permits, how Mesa‑Geo can plug into Mesa's upcoming multi‑space design and position/index translation hooks.
 
@@ -84,8 +83,6 @@ Deliver a Mesa‑Geo release that is intuitive and aligned with Mesa's modern sp
 - **Raster I/O & Sampling:** Provide `RasterLayer.from_file` and `RasterLayer.to_file` using rasterio or rioxarray (optional dependency) and implement `get_random_coord(cell)` for random sampling within a cell's geometry.
 
 - **Aggregation API:** Extend Mesa's `CellCollection` patterns to raster layers, with functions such as `do(fn)` for per‑cell operations, `select(predicate)`, `map(fn)` and `aggregate(func, by=None)` to compute statistics over groups or neighbourhoods.
-
-- **Coordinate Semantics:** Add Cell properties such as `cell.xy`, `cell.grid_pos` and `cell.rowcol`, emit deprecation warnings for `cell.pos` and `cell.indices`, and document the migration path.
 
 - **Visualisation Overhaul:** Update Mesa-Geo visualization to work reliably with Mesa's SolaraViz environment and current rendering expectations. Applicants are encouraged to propose a good GeoSpace visualization architecture and API. The proposal should ideally specify (1) the public API exposed to users, (2) how it plugs into `SolaraViz`, and (3) how raster + vector layers and agents are rendered.
 
