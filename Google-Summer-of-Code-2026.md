@@ -8,8 +8,9 @@ Getting involved with Mesa before submitting your proposal is essential. The str
 
 1. **Read the [GSoC Candidates Guide](https://github.com/projectmesa/mesa/blob/main/docs/GSoC.md)**: This guide contains insights from previous contributors about what made their proposals successful, common pitfalls to avoid, and how to make your application stand out.
 2. **Learn agent-based modeling**: Work through our [introductory tutorial](https://mesa.readthedocs.io/latest/getting_started.html). Understanding ABM concepts is non-negotiable; we're a modeling library, and you need to understand what our users are trying to accomplish.
-3. **Build models**: This is the most important step. Create your own models and contribute them to [mesa-examples](https://github.com/projectmesa/mesa-examples). Nothing demonstrates your readiness better than working code.
-4. **Join the conversation**: Connect with us on [Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) and [GitHub Discussions](https://github.com/projectmesa/mesa/discussions). Introduce yourself, ask questions, and participate in discussions. We want to get to know you before the application period.
+3. **Set up your learning space**: Fork the [GSoC-learning-space](https://github.com/mesa/GSoC-learning-space) template repo. This is your personal space to build models, document what you learn, and practice open-source workflows. See the repo README for full guidance.
+4. **Build models**: This is the most important step. Build models in your learning space and contribute polished ones to [mesa-examples](https://github.com/projectmesa/mesa-examples). Nothing demonstrates your readiness better than working code and a thoughtful writeup of what you learned.
+5. **Join the conversation**: Connect with us on [Matrix chat](https://matrix.to/#/#project-mesa:matrix.org) and [GitHub Discussions](https://github.com/projectmesa/mesa/discussions). Introduce yourself, ask questions, and participate in discussions. We want to get to know you before the application period.
 
 ## Key Dates for 2026
 The GSoC timeline spans most of the year, but there are a few critical deadlines set by Google:
@@ -41,6 +42,7 @@ Technical skills matter, but they're not everything. We're looking for contribut
 - **Curiosity over credentials:** We want people who ask questions, explore ideas, and dig into the codebase to understand how things work. A curious mindset will take you further than an impressive resume.
 - **Builders:** The best proposals come from people who've actually built Mesa models and discovered firsthand what's missing or could be improved. Theory is nice, but working code is better.
 - **Community mindset:** Open source is building together, and making that fun and exciting. It's a collaborative, non-zero-sum endeavor. Many of our past GSoC contributors have become maintainers and mentors, continuing to shape Mesa long after their GSoC summer ended. We're looking for people who might do the same.
+- **Open-source skills:** Writing code is only part of contributing. We value clear communication, clean git history, constructive code review, and the ability to collaborate asynchronously. Your learning space and PR process are where you demonstrate these.
 
 ### What makes a Strong proposal
 Your proposal is your chance to show us how you think and what you're capable of. Strong proposals typically share these characteristics:
@@ -111,6 +113,8 @@ Here's the most important advice we can give you: **Don't just fix random issues
 This might seem counterintuitive: shouldn't you be contributing code to show you can work on Mesa? But here's the thing: by building models with Mesa, you'll accomplish something more valuable. You'll understand what works well and what's frustrating. You'll discover genuine gaps that would make great projects. And you'll be able to write a proposal grounded in real experience rather than abstract ideas.
 
 When you build models, contribute some of them to [mesa-examples](https://github.com/projectmesa/mesa-examples). This shows you can work with our codebase and community processes, and it gives us something concrete to evaluate.
+
+To structure your learning, fork the [GSoC-learning-space](https://github.com/mesa/GSoC-learning-space) template repo. This is where you build models, document what you learn, and practice the collaborative workflows (git, code review, clear communication) that make contributions successful. When you open PRs on Mesa, you'll link back to relevant work in your learning space.
 
 ### Other Ways to Engage
 Building models is the priority, but there are other valuable ways to contribute:
